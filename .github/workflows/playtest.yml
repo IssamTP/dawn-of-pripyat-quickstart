@@ -1,0 +1,23 @@
+name: Pubblica il quickstart
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepara gli allegati Foundry
+        run: |
+          set -eu
+          test "v$(jq -r .version system.json)" = "$GITHUB_REF_NAME"
+          test "$(jq -r .download system.json)" = "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$GITHUB_REF_NAME/dop-foundry-quickstart.zip"
+          git archive --format=zip --output=dop-foundry-quickstart.zip HEAD -- system.json README.md quickstart.mjs quickstart.css module templates packs
+          unzip -tq dop-foundry-quickstart.zip
+      - name: Pubblica la versione di prova
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "Quickstart $GITHUB_REF_NAME · Playtest" --notes "Per installare il sistema in Foundry VTT 14, incolla il link dell’allegato system.json nel campo Manifest URL." system.json dop-foundry-quickstart.zip

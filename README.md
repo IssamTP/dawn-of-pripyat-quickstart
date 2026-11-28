@@ -15,7 +15,7 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 1. Nella schermata di configurazione di **Foundry VTT 14**, apri **Game Systems → Install System**.
 2. Incolla questo indirizzo nel campo **Manifest URL** e premi **Install**:
 
-   https://github.com/IssamTP/dop-foundry-quickstart/releases/download/v0.2.0/system.json
+   https://github.com/IssamTP/dawn-of-pripyat-quickstart/releases/download/v0.2.0/system.json
 
 3. Apri **Game Worlds → Create World** e scegli **Dawn of Pripyat — Quickstart** come sistema di gioco.
 4. Avvia il mondo e apri i compendi. In **Rassvet · Personaggi pregenerati** trovi i sei PG da assegnare ai giocatori. In **Zona · PNG e avversari** trovi i profili da trascinare nelle tue scene.
