@@ -43,6 +43,10 @@
     },
     "bar2": {
       "attribute": "sanity"
+    },
+    "texture": {
+      "src": "systems/dop-foundry-quickstart/assets/portraits/galina-kharitonova.jpg"
     }
-  }
+  },
+  "img": "systems/dop-foundry-quickstart/assets/portraits/galina-kharitonova.jpg"
 }

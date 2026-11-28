@@ -2,8 +2,6 @@ name: Pubblica il quickstart
 on:
   push:
     tags: ['v*']
-    branches: ['master']
-    paths: ['.github/workflows/playtest.yml']
 permissions:
   contents: write
 jobs:
@@ -25,7 +23,7 @@ jobs:
           set -eu
           test "v$(jq -r .version system.json)" = "$RELEASE_TAG"
           test "$(jq -r .download system.json)" = "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/dop-foundry-quickstart.zip"
-          git archive --format=zip --output=dop-foundry-quickstart.zip HEAD -- system.json README.md quickstart.mjs quickstart.css module templates packs
+          git archive --format=zip --output=dop-foundry-quickstart.zip HEAD -- system.json README.md quickstart.mjs quickstart.css module templates packs assets
           unzip -tq dop-foundry-quickstart.zip
       - name: Pubblica la versione di prova
         env:

@@ -1,4 +1,5 @@
 <section>
+  <img class="pg-portrait" src="{{document.img}}" alt="Ritratto di {{document.name}}">
   <input type="text" name="name" value="{{document.name}}" aria-label="Nome del personaggio">
   <p>{{system.role}} · {{system.age}} anni · Reputazione {{system.reputation}}</p>
   <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>

@@ -2,7 +2,7 @@
   "id": "dop-foundry-quickstart",
   "title": "Dawn of Pripyat — Quickstart",
   "description": "Sei PG pregenerati, PNG, fauna e mutanti per giocare nella Zona.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -48,5 +48,5 @@
   ],
   "url": "https://github.com/IssamTP/dawn-of-pripyat-quickstart",
   "manifest": "https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/master/system.json",
-  "download": "https://github.com/IssamTP/dawn-of-pripyat-quickstart/releases/download/v0.2.0/dop-foundry-quickstart.zip"
+  "download": "https://github.com/IssamTP/dawn-of-pripyat-quickstart/releases/download/v0.2.1/dop-foundry-quickstart.zip"
 }

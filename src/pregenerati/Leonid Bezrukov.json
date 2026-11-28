@@ -42,6 +42,10 @@
     },
     "bar2": {
       "attribute": "sanity"
+    },
+    "texture": {
+      "src": "systems/dop-foundry-quickstart/assets/portraits/leonid-bezrukov.jpg"
     }
-  }
+  },
+  "img": "systems/dop-foundry-quickstart/assets/portraits/leonid-bezrukov.jpg"
 }

@@ -5,3 +5,4 @@
 .dop-quickstart textarea { width: 100%; }
 .dop-roll-dice .dop-die { display: inline-block; padding: .15em .4em; }
 .dop-roll-dice .is-success { font-weight: bold; border: 1px solid currentColor; }
+.dop-quickstart .pg-portrait { display: block; height: 9rem; width: auto; margin: 0 auto .5rem; }
