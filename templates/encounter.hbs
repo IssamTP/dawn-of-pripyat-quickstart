@@ -1,4 +1,7 @@
 <section>
+  {{#if document.img}}{{#unless (eq document.img "icons/svg/mystery-man.svg")}}
+    <img class="pg-portrait" src="{{document.img}}" alt="{{document.name}}">
+  {{/unless}}{{/if}}
   <input type="text" name="name" value="{{document.name}}" aria-label="Nome dell’attore">
   <p>{{system.role}} · Quickstart, pag. {{system.page}}</p>
   <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>

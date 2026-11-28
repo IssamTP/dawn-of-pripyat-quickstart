@@ -35,8 +35,12 @@
     "disposition": 0,
     "bar1": {
       "attribute": "hp"
+    },
+    "texture": {
+      "src": "systems/dop-foundry-quickstart/assets/portraits/inghiottitore.jpg"
     }
   },
   "items": [],
-  "effects": []
+  "effects": [],
+  "img": "systems/dop-foundry-quickstart/assets/portraits/inghiottitore.jpg"
 }
