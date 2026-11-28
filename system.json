@@ -1,0 +1,37 @@
+{
+  "id": "dop-foundry-quickstart",
+  "title": "Dawn of Pripyat — Quickstart",
+  "description": "Sei personaggi pregenerati della Rassvet e prove di abilità per il quickstart italiano.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "IssamTP"
+    }
+  ],
+  "esmodules": [
+    "quickstart.mjs"
+  ],
+  "styles": [
+    "quickstart.css"
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {}
+    }
+  },
+  "primaryTokenAttribute": "hp",
+  "secondaryTokenAttribute": "sanity",
+  "packs": [
+    {
+      "name": "pregenerati",
+      "label": "Rassvet · Personaggi pregenerati",
+      "path": "packs/pregenerati",
+      "type": "Actor",
+      "system": "dop-foundry-quickstart"
+    }
+  ]
+}

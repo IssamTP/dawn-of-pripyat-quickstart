@@ -1,0 +1,49 @@
+{
+  "_id": "e0a9db4f6cf0ba4e",
+  "_key": "!actors!e0a9db4f6cf0ba4e",
+  "name": "Madalina Rogova",
+  "type": "character",
+  "system": {
+    "role": "Liquidatore",
+    "age": 54,
+    "reputation": 3,
+    "armor": 1,
+    "attributes": {
+      "strength": 2,
+      "agility": 4,
+      "intellect": 3,
+      "empathy": 4
+    },
+    "skills": {
+      "rangedCombat": 1,
+      "dexterity": 2,
+      "survival": 2,
+      "endurance": 1,
+      "knowledge": 1,
+      "mutants": 2,
+      "technology": 1
+    },
+    "security": "dexterity",
+    "hp": {
+      "value": 6,
+      "max": 6
+    },
+    "sanity": {
+      "value": 7,
+      "max": 7
+    },
+    "notes": "COLPO DI FORTUNA: Fortuna sfacciata - Puoi scegliere di avere un successo critico o un miglioramento della situazione in qualsiasi abilità base o avanzata purché conosciuta (significa ottenere tre 6). \nTALENTI: Minaccioso - Riuscire a spaventare gli altri con le parole, con uno sguardo o semplicemente assumendo un atteggiamento da duro sono doti innate per il personaggio. Guadagna +2 alle prove di PERSUASIONE quando minaccia qualcuno. \nEQUIPAGGIAMENTO: \nArmatura Rassvet (1,6) il primo valore si riferisce all’Armatura, il secondo alla capacità di assorbire punti Eridazione. \nMini registratore. \nStupefacenti Eccitanti (Gli effetti sono forti: un attributo aumenta di 1 per D6 ore. Le droghe causano affaticamento dopo l’utilizzo. Quando il PG smaltisce l’effetto, subisce 2 PF e subisce -1 all’attributo influenzato per mezza giornata). \nTirapugni (iniziativa +2, critico 3, danno 2). \nTorcia a pile, Abiti (da 50 ₽), Radio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8).",
+    "capacity": 4
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "actorLink": true,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "sanity"
+    }
+  }
+}

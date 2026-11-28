@@ -1,0 +1,48 @@
+{
+  "_id": "94eab60bfb05a22e",
+  "_key": "!actors!94eab60bfb05a22e",
+  "name": "Agnieszka Kolesnikov",
+  "type": "character",
+  "system": {
+    "role": "Spasitel",
+    "age": 26,
+    "reputation": 0,
+    "armor": 0,
+    "attributes": {
+      "strength": 3,
+      "agility": 3,
+      "intellect": 3,
+      "empathy": 4
+    },
+    "skills": {
+      "rangedCombat": 2,
+      "dexterity": 1,
+      "sensitivity": 1,
+      "endurance": 1,
+      "paranormal": 4,
+      "firstAid": 2
+    },
+    "security": "",
+    "hp": {
+      "value": 6,
+      "max": 6
+    },
+    "sanity": {
+      "value": 7,
+      "max": 7
+    },
+    "notes": "COLPO DI FORTUNA: Scorta di iodio - Il personaggio può assorbire automaticamente un punto di Radiazione appena ricevuto. Non può assorbire punti Radiazione pregressi non assorbiti o curati in precedenza. \nTALENTI: Studioso del paranormale - Non ti sei fermato di fronte allo scetticismo o alla paura. Quando avveniva qualcosa di strano o inspiegabile la tua curiosità ti ha spinto a indagare e comprendere. Il mistero ti affascina e riesci a mantenere la concentrazione molto meglio degli altri. Ottieni un +1 in POTERI PARANORMALI. \nVANTAGGI SKELET: elimina 1 punto di Eridazione al giorno (solo su di te). Non subisci gli effetti del buio. -2 sulle prove quando hai luce diretta puntata negli occhi. +2 sulle prove di Percezione che riguardano l’individuazione dei mutanti. \nEQUIPAGGIAMENTO: \nKit di pronto soccorso (10 usi , +2 Pronto Soccorso. guanti sterili monouso, disinfettante, garze sterili, telo, pinzette, cotone idrofilo, cerotti. forbici, lacci emostatici, ago e filo per suture). \nTirapugni (iniziativa +2, critico 3, danno 2) \nBinocolo (strumento ottico per vedere a distanza Lunga. Conferisce +1 a PERCEZIONE) \nTorcia a pile \nAbiti (da 50 ₽) \nRadio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8). \nPOTERE PARANORMALE: BATTITO. Concentrandoti per pochi secondi puoi sentire il battito del cuore degli esseri viventi che sono a distanza Lunga. In questo modo puoi comprendere quanti esseri viventi ci sono e anche capire chi di loro è agitato o calmo. EFFETTO: Quando usi questo potere una membrana chiude tutta la conca dell’orecchio.",
+    "capacity": 6
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "actorLink": true,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "sanity"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "843f2cddb0e6311f",
+  "_key": "!actors!843f2cddb0e6311f",
+  "name": "Galina Kharitonova",
+  "type": "character",
+  "system": {
+    "role": "Esperto riparatore",
+    "age": 38,
+    "reputation": 1,
+    "armor": 0,
+    "attributes": {
+      "strength": 3,
+      "agility": 4,
+      "intellect": 4,
+      "empathy": 3
+    },
+    "skills": {
+      "rangedCombat": 3,
+      "dexterity": 2,
+      "survival": 2,
+      "mutants": 2,
+      "firstAid": 1,
+      "technology": 2
+    },
+    "security": "technology",
+    "hp": {
+      "value": 7,
+      "max": 7
+    },
+    "sanity": {
+      "value": 7,
+      "max": 7
+    },
+    "notes": "COLPO DI FORTUNA: Resistenza dello Skelet - Il personaggio può assorbire automaticamente un punto di Eridazione appena ricevuto. Non può assorbire punti Eridazione pregressi non assorbiti o curati in precedenza. \nTALENTI: Conoscenza del Lysenko - Il personaggio possiede buone conoscenze dei mutanti +2 MUTANTI. \nEQUIPAGGIAMENTO: \nCorda (10 mt, una normale corda utile per tanti scopi). \nPezzi di ricambio base (per 1 riparazione, sufficienti per una singola riparazione a un qualsiasi oggetto o mezzo. Usati senza attrezzi impongono -2 a TECNOLOGIA). \nAttrezzi base per riparazioni (Attrezzi multifunzione per ogni tipo di riparazione, sempre che siano disponibili i pezzi di ricambio adatti. Non conferiscono alcun modificatore, ma sono necessari per le riparazioni). \nTorcia a pile, Abiti (da 50 ₽), Radio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8).",
+    "capacity": 6
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "actorLink": true,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "sanity"
+    }
+  }
+}

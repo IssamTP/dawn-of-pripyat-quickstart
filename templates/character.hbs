@@ -1,0 +1,21 @@
+<section>
+  <h2>{{document.name}}</h2>
+  <p>{{system.role}} · {{system.age}} anni · Reputazione {{system.reputation}}</p>
+  <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>
+  <div class="tracks">
+    <label>Ferite <input type="number" min="0" max="{{system.hp.max}}" name="system.hp.value" value="{{system.hp.value}}"> / {{system.hp.max}}</label>
+    <label>Sanità <input type="number" min="0" max="{{system.sanity.max}}" name="system.sanity.value" value="{{system.sanity.value}}"> / {{system.sanity.max}}</label>
+    <label>Radiazione <input type="number" min="0" name="system.radiation" value="{{system.radiation}}"></label>
+    <label>Eridazione <input type="number" min="0" name="system.eridation" value="{{system.eridation}}"></label>
+    <label>Armatura <input type="number" min="0" name="system.armor" value="{{system.armor}}"></label>
+    <label>Bonus iniziativa <input type="number" min="0" name="system.initiativeBonus" value="{{system.initiativeBonus}}"></label>
+  </div>
+  <h3>Prove di abilità</h3>
+  <label>Modificatore al tiro <input type="number" step="1" data-modifier value="0"></label>
+  <div class="skills">{{#each skills}}
+    <button type="button" data-action="check" data-skill="{{id}}" {{#unless available}}disabled{{/unless}}>{{label}} {{value}}{{#if secure}} · S{{/if}}</button>
+  {{/each}}</div>
+  <h3>Talenti ed equipaggiamento</h3>
+  <p>Ingombro massimo {{system.capacity}}</p>
+  <textarea name="system.notes" rows="12">{{system.notes}}</textarea>
+</section>

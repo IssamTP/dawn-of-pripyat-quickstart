@@ -1,0 +1,47 @@
+{
+  "_id": "0372533e7e092f4d",
+  "_key": "!actors!0372533e7e092f4d",
+  "name": "Leonid Bezrukov",
+  "type": "character",
+  "system": {
+    "role": "Assassino",
+    "age": 34,
+    "reputation": 1,
+    "armor": 0,
+    "attributes": {
+      "strength": 4,
+      "agility": 5,
+      "intellect": 3,
+      "empathy": 3
+    },
+    "skills": {
+      "rangedCombat": 1,
+      "meleeCombat": 2,
+      "dexterity": 1,
+      "evasion": 2,
+      "perception": 2
+    },
+    "security": "evasion",
+    "hp": {
+      "value": 9,
+      "max": 9
+    },
+    "sanity": {
+      "value": 6,
+      "max": 6
+    },
+    "notes": "COLPO DI FORTUNA: Sventratore - Se si colpisce un avversario con un’arma corpo a corpo il colpo è direttamente un successo critico (tre 6) indipendentemente dall’armatura del bersaglio. \nTALENTI: Silenzioso - Riuscire a trovare il luogo giusto per nascondersi e passare inosservati è a volte l’unico rimedio per sfuggire a un nemico o per spiarlo nell’ombra. Guadagna +2 nelle prove di ELUSIONE quando utilizza questa abilità per sfuggire, seguire o spiare un avversario. Questo modificatore non si applica se il personaggio intende attaccare. \nEQUIPAGGIAMENTO: \nSilenziatore per pistole (l’arma silenziata è ottima per uccidere un bersaglio senza farsi sentire. Tuttavia sparare da una distanza superiore di quella Corta causa un modificatore aggiuntivo di -1 sulla prova di COMBATTIMENTO A DISTANZA). \nStupefacenti Eccitanti (gli effetti sono forti: un attributo aumenta di 1 per D6 ore. Le droghe causano affaticamento dopo l’utilizzo. Quando il PG smaltisce l’effetto, subisce 2 PF e subisce -1 all’attributo influenzato per mezza giornata). \nColtello (iniziativa +1, danno 2, critico 2, distanza di Contatto). \nTorcia a pile, Abiti (da 50 ₽), Radio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8).",
+    "capacity": 8
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "actorLink": true,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "sanity"
+    }
+  }
+}
