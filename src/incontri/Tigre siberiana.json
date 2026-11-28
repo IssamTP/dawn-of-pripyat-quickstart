@@ -1,0 +1,42 @@
+{
+  "_id": "029c3874caf17890",
+  "_key": "!actors!029c3874caf17890",
+  "type": "encounter",
+  "name": "Tigre siberiana",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 7,
+      "agility": 6
+    },
+    "hp": {
+      "value": 10,
+      "max": 10
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 6,
+      "perception": 8,
+      "evasion": 6
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 16,
+    "attack": "tiger"
+  },
+  "prototypeToken": {
+    "name": "Tigre siberiana",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

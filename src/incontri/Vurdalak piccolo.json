@@ -1,0 +1,42 @@
+{
+  "_id": "756eb325198b48ca",
+  "_key": "!actors!756eb325198b48ca",
+  "type": "encounter",
+  "name": "Vurdalak piccolo",
+  "system": {
+    "role": "Mutante",
+    "page": 82,
+    "attributes": {
+      "strength": 2,
+      "agility": 4
+    },
+    "hp": {
+      "value": 6,
+      "max": 6
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 6,
+      "perception": 2,
+      "evasion": 2
+    },
+    "armor": 0,
+    "notes": "",
+    "reputation": 0,
+    "speed": 12,
+    "attack": "vurdalak"
+  },
+  "prototypeToken": {
+    "name": "Vurdalak piccolo",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

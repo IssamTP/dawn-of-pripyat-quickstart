@@ -1,0 +1,42 @@
+{
+  "_id": "c3260e62e8909720",
+  "_key": "!actors!c3260e62e8909720",
+  "type": "encounter",
+  "name": "Cane piccolo",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 2,
+      "agility": 4
+    },
+    "hp": {
+      "value": 2,
+      "max": 2
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 5,
+      "perception": 6,
+      "evasion": 6
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 8,
+    "attack": "wildlife"
+  },
+  "prototypeToken": {
+    "name": "Cane piccolo",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

@@ -1,0 +1,24 @@
+<section>
+  <input type="text" name="name" value="{{document.name}}" aria-label="Nome dell’attore">
+  <p>{{system.role}} · Quickstart, pag. {{system.page}}</p>
+  <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>
+  <div class="tracks">
+    <label>PF <input type="number" min="0" name="system.hp.value" value="{{system.hp.value}}"></label>
+    <label>PF massimi <input type="number" min="1" name="system.hp.max" value="{{system.hp.max}}"></label>
+    {{#if system.sanity.max}}
+    <label>Sanità <input type="number" min="0" max="{{system.sanity.max}}" name="system.sanity.value" value="{{system.sanity.value}}"> / {{system.sanity.max}}</label>
+    <span>Reputazione {{system.reputation}}</span>
+    {{/if}}
+    <span>Armatura {{system.armor}}</span>
+    {{#if system.speed}}<span>Velocità {{system.speed}}</span>{{/if}}
+    <label>Bonus iniziativa <input type="number" min="0" name="system.initiativeBonus" value="{{system.initiativeBonus}}"></label>
+  </div>
+  <h3>Prove di abilità</h3>
+  <label>Modificatore al tiro <input type="number" step="1" data-modifier value="0"></label>
+  <div class="skills">{{#each skills}}
+    <button type="button" data-action="check" data-skill="{{id}}">{{label}} · {{value}}d6</button>
+  {{/each}}</div>
+  {{#if system.attack}}<button type="button" data-action="attack">Attacco · 3d6</button>{{/if}}
+  <h3>Equipaggiamento e note del GM</h3>
+  <textarea name="system.notes" rows="4">{{system.notes}}</textarea>
+</section>

@@ -1,0 +1,46 @@
+{
+  "_id": "56242cc342c288a2",
+  "_key": "!actors!56242cc342c288a2",
+  "type": "encounter",
+  "name": "Dottor Podolski",
+  "system": {
+    "role": "PNG",
+    "page": 89,
+    "attributes": {
+      "strength": 2,
+      "agility": 2,
+      "intellect": 4,
+      "empathy": 5
+    },
+    "hp": {
+      "value": 4,
+      "max": 4
+    },
+    "sanity": {
+      "value": 9,
+      "max": 9
+    },
+    "skills": {
+      "persuasion": 8,
+      "sensitivity": 9,
+      "knowledge": 6,
+      "mutants": 8,
+      "science": 8
+    },
+    "armor": 0,
+    "notes": "",
+    "reputation": 5,
+    "speed": 0,
+    "attack": ""
+  },
+  "prototypeToken": {
+    "name": "Dottor Podolski",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

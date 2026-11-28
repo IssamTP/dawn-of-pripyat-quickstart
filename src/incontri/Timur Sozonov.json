@@ -1,0 +1,46 @@
+{
+  "_id": "04889d54c5325889",
+  "_key": "!actors!04889d54c5325889",
+  "type": "encounter",
+  "name": "Timur Sozonov",
+  "system": {
+    "role": "PNG",
+    "page": 77,
+    "attributes": {
+      "strength": 2,
+      "agility": 1,
+      "intellect": 4,
+      "empathy": 4
+    },
+    "hp": {
+      "value": 3,
+      "max": 3
+    },
+    "sanity": {
+      "value": 8,
+      "max": 8
+    },
+    "skills": {
+      "meleeCombat": 3,
+      "rangedCombat": 3,
+      "persuasion": 8,
+      "knowledge": 7,
+      "firstAid": 7
+    },
+    "armor": 0,
+    "notes": "Pistola semiautomatica · iniziativa +1, danno 2, critico 2, distanza media, CdF 4, 8 colpi.",
+    "reputation": 3,
+    "speed": 0,
+    "attack": ""
+  },
+  "prototypeToken": {
+    "name": "Timur Sozonov",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

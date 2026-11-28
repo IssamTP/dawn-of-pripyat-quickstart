@@ -1,0 +1,42 @@
+{
+  "_id": "dcd97fcae2ba10d2",
+  "_key": "!actors!dcd97fcae2ba10d2",
+  "type": "encounter",
+  "name": "Leopardo",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 4,
+      "agility": 8
+    },
+    "hp": {
+      "value": 7,
+      "max": 7
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 8,
+      "perception": 5,
+      "evasion": 8
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 18,
+    "attack": "wildlife"
+  },
+  "prototypeToken": {
+    "name": "Leopardo",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

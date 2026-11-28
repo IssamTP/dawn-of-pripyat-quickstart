@@ -1,0 +1,42 @@
+{
+  "_id": "0efd69678fa13887",
+  "_key": "!actors!0efd69678fa13887",
+  "type": "encounter",
+  "name": "Lupo",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 4,
+      "agility": 5
+    },
+    "hp": {
+      "value": 6,
+      "max": 6
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 6,
+      "perception": 6,
+      "evasion": 8
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 14,
+    "attack": "wildlife"
+  },
+  "prototypeToken": {
+    "name": "Lupo",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

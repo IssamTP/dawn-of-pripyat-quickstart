@@ -1,5 +1,5 @@
 <section>
-  <h2>{{document.name}}</h2>
+  <input type="text" name="name" value="{{document.name}}" aria-label="Nome del personaggio">
   <p>{{system.role}} · {{system.age}} anni · Reputazione {{system.reputation}}</p>
   <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>
   <div class="tracks">

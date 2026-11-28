@@ -1,3 +1,4 @@
+import {attacks} from "./module/attack-tables.mjs";
 import {ATTRIBUTES, SKILLS} from "./module/skills.mjs";
 import {dicePoolMarkup} from "./module/dice.mjs";
 
@@ -13,6 +14,16 @@ class Character extends foundry.abstract.TypeDataModel {
       capacity: integer(), hp: resource(), sanity: resource(), radiation: integer(), eridation: integer(),
       attributes: scores(ATTRIBUTES), skills: scores(SKILLS), security: new StringField(),
       notes: new StringField(), initiativeBonus: integer()
+    };
+  }
+}
+
+class Encounter extends foundry.abstract.TypeDataModel {
+  static defineSchema() {
+    return {
+      role: new StringField(), page: integer(), hp: resource(), sanity: resource(),
+      armor: integer(), speed: integer(), reputation: integer(), initiativeBonus: integer(),
+      attributes: scores(ATTRIBUTES), skills: scores(SKILLS), attack: new StringField(), notes: new StringField()
     };
   }
 }
@@ -37,10 +48,32 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
     const data = this.actor.system;
     if (!skill || (skill.kind === "advanced" && !data.skills[skill.id])) return;
     const modifier = Number(this.element.querySelector("[data-modifier]").value);
-    const dice = data.attributes[skill.attribute] + data.skills[skill.id] + Number(data.security === skill.id) + modifier;
+    const pool = this.actor.type === "encounter" ? data.skills[skill.id]
+      : data.attributes[skill.attribute] + data.skills[skill.id] + Number(data.security === skill.id);
+    const dice = pool + modifier;
     if (!Number.isSafeInteger(dice) || dice < 1) return ui.notifications.warn("La prova richiede almeno un dado.");
     const roll = await new Roll(dice + "d6").evaluate();
     await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: skill.label + dicePoolMarkup(roll)});
+  }
+}
+
+class EncounterSheet extends Sheet {
+  static PARTS = {main: {template: "systems/dop-foundry-quickstart/templates/encounter.hbs", scrollable: [""]}};
+  static DEFAULT_OPTIONS = {actions: {attack: EncounterSheet.attack}};
+
+  async _prepareContext(options) {
+    const context = await super._prepareContext(options);
+    context.attributes = context.attributes.filter(attribute => attribute.value > 0);
+    context.skills = context.skills.filter(skill => skill.value > 0);
+    return context;
+  }
+
+  static async attack() {
+    const table = attacks[this.actor.system.attack];
+    if (!table) return;
+    const roll = await new Roll("3d6").evaluate();
+    const [, outcome] = table.find(([upper]) => roll.total <= upper);
+    await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: outcome});
   }
 }
 
@@ -58,6 +91,9 @@ class Combat extends foundry.documents.Combat {
 
 Hooks.once("init", () => {
   CONFIG.Actor.dataModels.character = Character;
+  CONFIG.Actor.dataModels.encounter = Encounter;
+  foundry.applications.apps.DocumentSheetConfig.registerSheet(Actor, "dop-foundry-quickstart", EncounterSheet,
+    {types: ["encounter"], makeDefault: true, label: "PNG e avversari"});
   CONFIG.Combatant.documentClass = Combatant;
   CONFIG.Combat.documentClass = Combat;
   CONFIG.Combat.initiative.formula = "1d6";

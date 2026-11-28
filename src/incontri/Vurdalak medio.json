@@ -1,0 +1,42 @@
+{
+  "_id": "d8fa460fa40e5469",
+  "_key": "!actors!d8fa460fa40e5469",
+  "type": "encounter",
+  "name": "Vurdalak medio",
+  "system": {
+    "role": "Mutante",
+    "page": 82,
+    "attributes": {
+      "strength": 3,
+      "agility": 3
+    },
+    "hp": {
+      "value": 7,
+      "max": 7
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 5,
+      "perception": 2,
+      "evasion": 2
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 12,
+    "attack": "vurdalak"
+  },
+  "prototypeToken": {
+    "name": "Vurdalak medio",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "56d5db19d17f88ec",
+  "_key": "!actors!56d5db19d17f88ec",
+  "type": "encounter",
+  "name": "Vurdalak grande",
+  "system": {
+    "role": "Mutante",
+    "page": 82,
+    "attributes": {
+      "strength": 4,
+      "agility": 2
+    },
+    "hp": {
+      "value": 8,
+      "max": 8
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 4,
+      "perception": 2,
+      "evasion": 2
+    },
+    "armor": 2,
+    "notes": "",
+    "reputation": 0,
+    "speed": 10,
+    "attack": "vurdalak"
+  },
+  "prototypeToken": {
+    "name": "Vurdalak grande",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

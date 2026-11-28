@@ -1,0 +1,46 @@
+{
+  "_id": "848ae7f35852b88f",
+  "_key": "!actors!848ae7f35852b88f",
+  "type": "encounter",
+  "name": "Soldato Lysenko",
+  "system": {
+    "role": "PNG",
+    "page": 78,
+    "attributes": {
+      "strength": 4,
+      "agility": 4,
+      "intellect": 2,
+      "empathy": 2
+    },
+    "hp": {
+      "value": 8,
+      "max": 8
+    },
+    "sanity": {
+      "value": 4,
+      "max": 4
+    },
+    "skills": {
+      "meleeCombat": 5,
+      "rangedCombat": 8,
+      "perception": 4,
+      "survival": 3,
+      "mutants": 3
+    },
+    "armor": 6,
+    "notes": "Armatura Lysenko. Pistola semiautomatica (+2 iniziativa, distanza media). AK47 migliorato (+1 iniziativa). Pistola · danno 2, critico 2, CdF 4, 8 colpi. Fucile · danno 3, critico 2, distanza lunga, CdF 10, 30 colpi, due caricatori di riserva.",
+    "reputation": 2,
+    "speed": 0,
+    "attack": ""
+  },
+  "prototypeToken": {
+    "name": "Soldato Lysenko",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

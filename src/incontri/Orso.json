@@ -1,0 +1,42 @@
+{
+  "_id": "4562f32e913d8989",
+  "_key": "!actors!4562f32e913d8989",
+  "type": "encounter",
+  "name": "Orso",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 6,
+      "agility": 4
+    },
+    "hp": {
+      "value": 10,
+      "max": 10
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 5,
+      "perception": 7,
+      "evasion": 4
+    },
+    "armor": 2,
+    "notes": "",
+    "reputation": 0,
+    "speed": 14,
+    "attack": "bear"
+  },
+  "prototypeToken": {
+    "name": "Orso",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

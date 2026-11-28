@@ -1,8 +1,8 @@
 {
   "id": "dop-foundry-quickstart",
   "title": "Dawn of Pripyat — Quickstart",
-  "description": "Sei personaggi pregenerati della Rassvet e prove di abilità per il quickstart italiano.",
-  "version": "0.1.0",
+  "description": "Sei PG pregenerati, PNG, fauna e mutanti per giocare nella Zona.",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -20,7 +20,8 @@
   ],
   "documentTypes": {
     "Actor": {
-      "character": {}
+      "character": {},
+      "encounter": {}
     }
   },
   "primaryTokenAttribute": "hp",
@@ -32,6 +33,17 @@
       "path": "packs/pregenerati",
       "type": "Actor",
       "system": "dop-foundry-quickstart"
+    },
+    {
+      "name": "incontri",
+      "label": "Zona · PNG e avversari",
+      "path": "packs/incontri",
+      "type": "Actor",
+      "system": "dop-foundry-quickstart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }

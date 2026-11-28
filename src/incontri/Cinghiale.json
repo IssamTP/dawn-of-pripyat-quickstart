@@ -1,0 +1,42 @@
+{
+  "_id": "a2758f06a778736d",
+  "_key": "!actors!a2758f06a778736d",
+  "type": "encounter",
+  "name": "Cinghiale",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 3,
+      "agility": 3
+    },
+    "hp": {
+      "value": 5,
+      "max": 5
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 5,
+      "perception": 3,
+      "evasion": 3
+    },
+    "armor": 2,
+    "notes": "",
+    "reputation": 0,
+    "speed": 12,
+    "attack": "wildlife"
+  },
+  "prototypeToken": {
+    "name": "Cinghiale",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

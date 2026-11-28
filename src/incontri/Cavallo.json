@@ -1,0 +1,42 @@
+{
+  "_id": "8dc21f79d3245a3b",
+  "_key": "!actors!8dc21f79d3245a3b",
+  "type": "encounter",
+  "name": "Cavallo",
+  "system": {
+    "role": "Fauna",
+    "page": 78,
+    "attributes": {
+      "strength": 5,
+      "agility": 6
+    },
+    "hp": {
+      "value": 8,
+      "max": 8
+    },
+    "sanity": {
+      "value": 0,
+      "max": 0
+    },
+    "skills": {
+      "dexterity": 6,
+      "perception": 5,
+      "evasion": 6
+    },
+    "armor": 1,
+    "notes": "",
+    "reputation": 0,
+    "speed": 14,
+    "attack": "wildlife"
+  },
+  "prototypeToken": {
+    "name": "Cavallo",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}

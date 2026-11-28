@@ -1,0 +1,46 @@
+{
+  "_id": "56697da306c5d395",
+  "_key": "!actors!56697da306c5d395",
+  "type": "encounter",
+  "name": "Soldato della Ruka",
+  "system": {
+    "role": "PNG",
+    "page": 93,
+    "attributes": {
+      "strength": 3,
+      "agility": 4,
+      "intellect": 2,
+      "empathy": 2
+    },
+    "hp": {
+      "value": 7,
+      "max": 7
+    },
+    "sanity": {
+      "value": 4,
+      "max": 4
+    },
+    "skills": {
+      "meleeCombat": 5,
+      "rangedCombat": 7,
+      "perception": 4,
+      "survival": 5,
+      "mutants": 4
+    },
+    "armor": 3,
+    "notes": "Armatura pesante in Kevlar. Pistola semiautomatica (+1 iniziativa, distanza lunga). AN-94 Nikonov migliorato (+2 iniziativa). Pistola · danno 2, critico 2, CdF 4, 8 colpi. Fucile · danno 3, critico 2, distanza lunga, CdF 10, 30 colpi, due caricatori di riserva.",
+    "reputation": 2,
+    "speed": 0,
+    "attack": ""
+  },
+  "prototypeToken": {
+    "name": "Soldato della Ruka",
+    "actorLink": false,
+    "disposition": 0,
+    "bar1": {
+      "attribute": "hp"
+    }
+  },
+  "items": [],
+  "effects": []
+}
