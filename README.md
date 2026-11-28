@@ -10,16 +10,27 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 - **16 profili di PNG, animali e mutanti** da portare in scena, dai soldati della Lysenko ai Vurdalak. Il master può importarli, duplicarli e rinominarli. Ogni avversario sulla mappa tiene traccia dei propri punti ferita.
 - **Tiri in chat e iniziativa.** Le schede calcolano i dadi delle prove e contano i successi. Per gli attacchi di fauna e mutanti, la chat mostra l’esito della tabella del quickstart. Il master applica danni ed effetti.
 
-## Playtest pubblico su Foundry VTT 14
+## Installazione su Foundry VTT 14
 
-Il ramo develop distribuisce **Dawn of Pripyat — Quickstart (Develop)** con un ID dedicato. Per provare i nuovi aggiornamenti crea un mondo di test con questa edizione.
+Puoi installare entrambe le edizioni. Ciascuna riceve gli aggiornamenti del proprio canale.
 
-1. Nella schermata di configurazione di **Foundry VTT 14**, apri **Game Systems → Install System**.
-2. Incolla questo indirizzo nel campo **Manifest URL** e premi **Install**:
+### Versione principale · master
 
-   https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/develop/channel/system.json
+Per giocare con **Dawn of Pripyat — Quickstart**, usa il seguente link.
 
-3. Apri **Game Worlds → Create World** e scegli **Dawn of Pripyat — Quickstart (Develop)** come sistema di gioco.
+<https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/master/system.json>
+
+### Playtest pubblico · develop
+
+Per provare le novità con la community, scegli **Dawn of Pripyat — Quickstart (Develop)** e usa il seguente link.
+
+<https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/develop/channel/system.json>
+
+### Come iniziare
+
+1. Nella schermata di configurazione di Foundry, apri **Game Systems → Install System**.
+2. Incolla il link del canale scelto nel campo **Manifest URL** e premi **Install**.
+3. Apri **Game Worlds → Create World** e seleziona il sistema corrispondente al canale scelto.
 4. Avvia il mondo e apri i compendi. In **Rassvet · Personaggi pregenerati** trovi i sei PG da assegnare ai giocatori. In **Zona · PNG e avversari** trovi i profili da trascinare nelle tue scene.
 
 ## Crediti
