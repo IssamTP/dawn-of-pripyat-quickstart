@@ -10,14 +10,16 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 - **16 profili di PNG, animali e mutanti** da portare in scena, dai soldati della Lysenko ai Vurdalak. Il master può importarli, duplicarli e rinominarli. Ogni avversario sulla mappa tiene traccia dei propri punti ferita.
 - **Tiri in chat e iniziativa.** Le schede calcolano i dadi delle prove e contano i successi. Per gli attacchi di fauna e mutanti, la chat mostra l’esito della tabella del quickstart. Il master applica danni ed effetti.
 
-## Come iniziare
+## Playtest pubblico su Foundry VTT 14
+
+Il ramo develop distribuisce **Dawn of Pripyat — Quickstart (Develop)** con un ID dedicato. Per provare i nuovi aggiornamenti crea un mondo di test con questa edizione.
 
 1. Nella schermata di configurazione di **Foundry VTT 14**, apri **Game Systems → Install System**.
 2. Incolla questo indirizzo nel campo **Manifest URL** e premi **Install**:
 
-   https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/master/system.json
+   https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/develop/channel/system.json
 
-3. Apri **Game Worlds → Create World** e scegli **Dawn of Pripyat — Quickstart** come sistema di gioco.
+3. Apri **Game Worlds → Create World** e scegli **Dawn of Pripyat — Quickstart (Develop)** come sistema di gioco.
 4. Avvia il mondo e apri i compendi. In **Rassvet · Personaggi pregenerati** trovi i sei PG da assegnare ai giocatori. In **Zona · PNG e avversari** trovi i profili da trascinare nelle tue scene.
 
 ## Crediti

@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 import zipfile
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("base_url", help="Base URL serving the private channel directory")
+parser.add_argument("base_url", help="Base URL serving the development channel directory")
 parser.add_argument("version", help="Numeric Foundry development version, e.g. 0.2.1.1")
 args = parser.parse_args()
 base = args.base_url.rstrip("/")
