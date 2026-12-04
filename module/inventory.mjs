@@ -16,3 +16,26 @@ export function migrateCharacterInventory(source) {
   source.notes = [before, remainder].filter(Boolean).join("\n");
   return source;
 }
+
+const itemChecks = [
+  ["Pistola semiautomatica", "rangedCombat", 0],
+  ["SMG pesante", "rangedCombat", 0],
+  ["Coltello da guerra/machete", "meleeCombat", 0],
+  ["Coltello", "meleeCombat", 0],
+  ["Tirapugni", "meleeCombat", 0],
+  ["Kit di pronto soccorso", "firstAid", 2],
+  ["Kit Trauma", "firstAid", 2],
+  ["Binocolo", "perception", 1],
+  ["Attrezzi base per riparazioni", "technology", 0],
+  ["Pezzi di ricambio base", "technology", -2, "senza attrezzi"],
+  ["Silenziatore per pistole", "rangedCombat", -1, "oltre la distanza corta"]
+];
+
+export function inventoryChecks(inventory = "") {
+  const names = new Set(inventory.split("\n").map(line =>
+    line.split("(")[0].trim().replace(/\.$/, "").toLowerCase()));
+  return itemChecks.filter(([name]) => names.has(name.toLowerCase()))
+    .map(([name, skill, bonus, condition]) => ({
+      name, skill, bonus, condition, modifierLabel: bonus > 0 ? "+" + bonus : bonus || ""
+    }));
+}

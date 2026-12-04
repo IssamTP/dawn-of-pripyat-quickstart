@@ -18,6 +18,13 @@
   {{/each}}</div>
   <h3>Inventario</h3>
   <p>Ingombro massimo {{system.capacity}}</p>
+  {{#if inventoryChecks.length}}
+  <div class="skills">{{#each inventoryChecks}}
+    <button type="button" data-action="check" data-item="{{name}}" {{#unless available}}disabled{{/unless}}>
+      {{name}} · {{label}} {{modifierLabel}}{{#if condition}} ({{condition}}){{/if}}
+    </button>
+  {{/each}}</div>
+  {{/if}}
   <textarea name="system.inventory" aria-label="Armi e oggetti, uno per riga" rows="9">{{system.inventory}}</textarea>
   <h3>Talenti, poteri e note</h3>
   <textarea name="system.notes" rows="6">{{system.notes}}</textarea>

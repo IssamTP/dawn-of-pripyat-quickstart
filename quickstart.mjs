@@ -1,4 +1,4 @@
-import {migrateCharacterInventory} from "./module/inventory.mjs";
+import {inventoryChecks, migrateCharacterInventory} from "./module/inventory.mjs";
 import {attacks} from "./module/attack-tables.mjs";
 import {ATTRIBUTES, SKILLS} from "./module/skills.mjs";
 import {dicePoolMarkup} from "./module/dice.mjs";
@@ -43,22 +43,29 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     const system = this.actor.system;
-    return {...context, system, attributes: ATTRIBUTES.map(a => ({...a, value: system.attributes[a.id]})),
+    const items = inventoryChecks(system.inventory).map(item => {
+      const skill = SKILLS.find(s => s.id === item.skill);
+      return {...item, label: skill.label, available: skill.kind === "base" || system.skills[skill.id] > 0};
+    });
+    return {...context, system, inventoryChecks: items, attributes: ATTRIBUTES.map(a => ({...a, value: system.attributes[a.id]})),
       skills: SKILLS.map(s => ({...s, value: system.skills[s.id], secure: system.security === s.id,
         available: s.kind === "base" || system.skills[s.id] > 0}))};
   }
 
   static async rollSkill(event, button) {
-    const skill = SKILLS.find(s => s.id === button.dataset.skill);
     const data = this.actor.system;
+    const itemName = button.dataset.item;
+    const item = itemName && inventoryChecks(data.inventory).find(check => check.name === itemName);
+    if (itemName && !item) return;
+    const skill = SKILLS.find(s => s.id === (item?.skill ?? button.dataset.skill));
     if (!skill || (skill.kind === "advanced" && !data.skills[skill.id])) return;
     const modifier = Number(this.element.querySelector("[data-modifier]").value);
     const pool = this.actor.type === "encounter" ? data.skills[skill.id]
       : data.attributes[skill.attribute] + data.skills[skill.id] + Number(data.security === skill.id);
-    const dice = pool + modifier;
+    const dice = pool + modifier + (item?.bonus ?? 0);
     if (!Number.isSafeInteger(dice) || dice < 1) return ui.notifications.warn("La prova richiede almeno un dado.");
     const roll = await new Roll(dice + "d6").evaluate();
-    await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: skill.label + dicePoolMarkup(roll)});
+    await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: [item?.name, skill.label, item?.condition, item?.modifierLabel].filter(Boolean).join(" · ") + dicePoolMarkup(roll)});
   }
 }
 
