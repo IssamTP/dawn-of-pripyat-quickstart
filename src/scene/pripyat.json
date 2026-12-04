@@ -1,0 +1,33 @@
+{
+  "_id": "PripyatCity00001",
+  "_key": "!scenes!PripyatCity00001",
+  "name": "Pripyat",
+  "width": 2388,
+  "height": 1688,
+  "thumb": "systems/dop-foundry-quickstart/assets/scene/pripyat.webp",
+  "active": false,
+  "navigation": false,
+  "padding": 0,
+  "grid": {
+    "type": 0
+  },
+  "tokenVision": false,
+  "ownership": {
+    "default": 0
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "_key": "!scenes.levels!PripyatCity00001.defaultLevel0000",
+      "name": "Città",
+      "background": {
+        "src": "systems/dop-foundry-quickstart/assets/scene/pripyat.webp"
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 12
+      }
+    }
+  ]
+}

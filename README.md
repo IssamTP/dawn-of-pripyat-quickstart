@@ -10,6 +10,10 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 - **16 profili di PNG, animali e mutanti** da portare in scena, dai soldati della Lysenko ai Vurdalak. Il master può importarli, duplicarli e rinominarli. Ogni avversario sulla mappa tiene traccia dei propri punti ferita.
 - **Tiri in chat e iniziativa.** Le schede calcolano i dadi delle prove e contano i successi. Per gli attacchi di fauna e mutanti, la chat mostra l’esito della tabella del quickstart. Il master applica danni ed effetti.
 
+## Scene dell’avventura
+
+Il compendio **Lo scienziato di Pripyat · Scene** contiene la mappa della città (pagine 102–103 del quickstart) e il secondo piano del palazzo della Krae (pagina 106). Come master, importa la scena nel mondo, aprila per controllarla e attivala quando vuoi mostrarla ai giocatori. La mappa della città include la legenda originale dei luoghi. La planimetria è senza griglia e puoi collocarvi i token del gruppo.
+
 ## Installazione su Foundry VTT 14
 
 Puoi installare entrambe le edizioni. Ciascuna riceve gli aggiornamenti del proprio canale.

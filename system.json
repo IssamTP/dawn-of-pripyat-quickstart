@@ -44,6 +44,17 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "scene",
+      "label": "Lo scienziato di Pripyat · Scene",
+      "path": "packs/scene",
+      "type": "Scene",
+      "system": "dop-foundry-quickstart",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "url": "https://github.com/IssamTP/dawn-of-pripyat-quickstart",

@@ -1,0 +1,33 @@
+{
+  "_id": "KraeBuilding0001",
+  "_key": "!scenes!KraeBuilding0001",
+  "name": "Palazzo della Krae · Secondo piano",
+  "width": 933,
+  "height": 1684,
+  "thumb": "systems/dop-foundry-quickstart/assets/scene/palazzo-krae.webp",
+  "active": false,
+  "navigation": false,
+  "padding": 0,
+  "grid": {
+    "type": 0
+  },
+  "tokenVision": false,
+  "ownership": {
+    "default": 0
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "_key": "!scenes.levels!KraeBuilding0001.defaultLevel0000",
+      "name": "Secondo piano",
+      "background": {
+        "src": "systems/dop-foundry-quickstart/assets/scene/palazzo-krae.webp"
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 12
+      }
+    }
+  ]
+}
