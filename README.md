@@ -10,6 +10,17 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 - **16 profili di PNG, animali e mutanti** da portare in scena, dai soldati della Lysenko ai Vurdalak. Il master può importarli, duplicarli e rinominarli. Ogni avversario sulla mappa tiene traccia dei propri punti ferita.
 - **Tiri in chat e iniziativa.** Le schede calcolano i dadi delle prove e contano i successi. Per gli attacchi di fauna e mutanti, la chat mostra l’esito della tabella del quickstart. Il master applica danni ed effetti.
 
+## Scene dell’avventura
+
+Il compendio **Lo scienziato di Pripyat · Scene** contiene la mappa della città (pagine 102–103 del quickstart) e il secondo piano del palazzo della Krae (pagina 106). Come master, importa la scena nel mondo, aprila per controllarla e attivala quando vuoi mostrarla ai giocatori. La mappa della città include la legenda originale dei luoghi. La planimetria è senza griglia e puoi collocarvi i token del gruppo.
+
+## Novità della 0.2.8 rispetto alla 0.2.1
+
+- **Schede dei PG.** Armi e dotazioni hanno una sezione Inventario modificabile. I pulsanti degli oggetti tirano l’abilità associata e applicano i bonus previsti. Il titolo della finestra mostra il nome del gioco e del personaggio.
+- **Attacchi dal token.** Fai clic destro sul token per usare le armi di PG e PNG o tirare sulla tabella di attacco della creatura.
+- **Inghiottitore.** La scheda e il token usano il ritratto del quickstart. Ogni attacco mostra i tre d6 separati e l’esito determinato dalla loro somma. Il mutante effettua due attacchi per turno.
+- **Scene.** Puoi importare le mappe di Pripyat e del palazzo della Krae. Il secondo piano comprende muri, 20 porte interattive e 19 finestre. Per provare le collisioni da GM, disattiva il movimento senza vincoli nei controlli del token (icona del fantasma).
+
 ## Installazione su Foundry VTT 14
 
 Puoi installare entrambe le edizioni. Ciascuna riceve gli aggiornamenti del proprio canale.
@@ -35,4 +46,4 @@ Per provare le novità con la community, scegli **Dawn of Pripyat — Quickstart
 
 ## Crediti
 
-*Dawn of Pripyat* è un gioco di **Sergio e Stefano Trenna**, © 2022 Collettivo Antracite. Questo adattamento per Foundry VTT è un progetto della community basato sull’edizione italiana del quickstart. I diritti sui contenuti del gioco restano riservati ai rispettivi titolari.
+*Dawn of Pripyat* è un gioco di **Sergio e Stefano Trenna**, © 2022 [Collettivo Antracite](https://www.collettivoantracite.it/). Questo adattamento per Foundry VTT è un progetto della community basato sull’edizione italiana del quickstart. I diritti sui contenuti del gioco restano riservati ai rispettivi titolari.

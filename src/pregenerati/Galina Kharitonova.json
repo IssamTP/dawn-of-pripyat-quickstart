@@ -31,8 +31,9 @@
       "value": 7,
       "max": 7
     },
-    "notes": "COLPO DI FORTUNA: Resistenza dello Skelet - Il personaggio può assorbire automaticamente un punto di Eridazione appena ricevuto. Non può assorbire punti Eridazione pregressi non assorbiti o curati in precedenza. \nTALENTI: Conoscenza del Lysenko - Il personaggio possiede buone conoscenze dei mutanti +2 MUTANTI. \nEQUIPAGGIAMENTO: \nCorda (10 mt, una normale corda utile per tanti scopi). \nPezzi di ricambio base (per 1 riparazione, sufficienti per una singola riparazione a un qualsiasi oggetto o mezzo. Usati senza attrezzi impongono -2 a TECNOLOGIA). \nAttrezzi base per riparazioni (Attrezzi multifunzione per ogni tipo di riparazione, sempre che siano disponibili i pezzi di ricambio adatti. Non conferiscono alcun modificatore, ma sono necessari per le riparazioni). \nTorcia a pile, Abiti (da 50 ₽), Radio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8).",
-    "capacity": 6
+    "notes": "COLPO DI FORTUNA: Resistenza dello Skelet - Il personaggio può assorbire automaticamente un punto di Eridazione appena ricevuto. Non può assorbire punti Eridazione pregressi non assorbiti o curati in precedenza. \nTALENTI: Conoscenza del Lysenko - Il personaggio possiede buone conoscenze dei mutanti +2 MUTANTI.",
+    "capacity": 6,
+    "inventory": "Corda (10 mt, una normale corda utile per tanti scopi).\nPezzi di ricambio base (per 1 riparazione, sufficienti per una singola riparazione a un qualsiasi oggetto o mezzo. Usati senza attrezzi impongono -2 a TECNOLOGIA).\nAttrezzi base per riparazioni (Attrezzi multifunzione per ogni tipo di riparazione, sempre che siano disponibili i pezzi di ricambio adatti. Non conferiscono alcun modificatore, ma sono necessari per le riparazioni).\nTorcia a pile\nAbiti (da 50 ₽)\nRadio, raggio: 1km.\nPistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8)."
   },
   "items": [],
   "effects": [],

@@ -31,8 +31,9 @@
       "value": 6,
       "max": 6
     },
-    "notes": "COLPO DI FORTUNA: Colpo di striscio - Se il personaggio viene attaccato da qualsiasi distanza può ignorare quell’attacco nel momento in cui il colpo va a segno. Deve dichiarare di utilizzare il Colpo di Fortuna prima di aver tirato eventualmente la resistenza dell’armatura. \nTALENTI: Coriaceo - Il personaggio ha un’ottima costituzione e una pelle molto robusta, guadagna 2 PF da aggiungere al totale. \nEQUIPAGGIAMENTO: \nArmatura leggera in kevlar (2). \nColtello da guerra/machete (iniziativa +1, danno 1, critico 2). \nTorcia a pile, Abiti (da 50 ₽), Radio, raggio: 1km. \nArmi: Pistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8), Smg pesante (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 15, colpi 60).",
-    "capacity": 6
+    "notes": "COLPO DI FORTUNA: Colpo di striscio - Se il personaggio viene attaccato da qualsiasi distanza può ignorare quell’attacco nel momento in cui il colpo va a segno. Deve dichiarare di utilizzare il Colpo di Fortuna prima di aver tirato eventualmente la resistenza dell’armatura. \nTALENTI: Coriaceo - Il personaggio ha un’ottima costituzione e una pelle molto robusta, guadagna 2 PF da aggiungere al totale.",
+    "capacity": 6,
+    "inventory": "Armatura leggera in kevlar (2).\nColtello da guerra/machete (iniziativa +1, danno 1, critico 2).\nTorcia a pile\nAbiti (da 50 ₽)\nRadio, raggio: 1km.\nPistola semiautomatica (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 4, colpi 8).\nSmg pesante (iniziativa +1, danno 2, critico 2, distanza Lunga, cdf 15, colpi 60)."
   },
   "items": [],
   "effects": [],

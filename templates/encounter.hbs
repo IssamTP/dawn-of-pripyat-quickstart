@@ -1,4 +1,7 @@
 <section>
+  {{#if document.img}}{{#unless (eq document.img "icons/svg/mystery-man.svg")}}
+    <img class="pg-portrait" src="{{document.img}}" alt="{{document.name}}">
+  {{/unless}}{{/if}}
   <input type="text" name="name" value="{{document.name}}" aria-label="Nome dell’attore">
   <p>{{system.role}} · Quickstart, pag. {{system.page}}</p>
   <p>{{#each attributes}}{{label}} <strong>{{value}}</strong> &nbsp; {{/each}}</p>
@@ -18,7 +21,7 @@
   <div class="skills">{{#each skills}}
     <button type="button" data-action="check" data-skill="{{id}}">{{label}} · {{value}}d6</button>
   {{/each}}</div>
-  {{#if system.attack}}<button type="button" data-action="attack">Attacco · 3d6</button>{{/if}}
+  {{#if system.attack}}<button type="button" data-action="attack">{{tableAttackLabel}}</button>{{/if}}
   <h3>Equipaggiamento e note del GM</h3>
   <textarea name="system.notes" rows="4">{{system.notes}}</textarea>
 </section>

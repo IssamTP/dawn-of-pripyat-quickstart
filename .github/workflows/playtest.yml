@@ -25,9 +25,9 @@ jobs:
           test "$(jq -r .download system.json)" = "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/dop-foundry-quickstart.zip"
           git archive --format=zip --output=dop-foundry-quickstart.zip HEAD -- system.json README.md quickstart.mjs quickstart.css module templates packs assets
           unzip -tq dop-foundry-quickstart.zip
-      - name: Pubblica la versione di prova
+      - name: Pubblica la versione principale
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then exit 0; fi
-          gh release create "$RELEASE_TAG" --verify-tag --prerelease --title "Quickstart $RELEASE_TAG · Playtest" --notes "Per installare il sistema in Foundry VTT 14, incolla il link dell’allegato system.json nel campo Manifest URL." system.json dop-foundry-quickstart.zip
+          gh release create "$RELEASE_TAG" --verify-tag --latest --title "Dawn of Pripyat — Quickstart $RELEASE_TAG" --notes "Per installare il sistema in Foundry VTT 14, incolla il link dell’allegato system.json nel campo Manifest URL." system.json dop-foundry-quickstart.zip

@@ -1,0 +1,2744 @@
+{
+  "_id": "KraeBuilding0001",
+  "_key": "!scenes!KraeBuilding0001",
+  "name": "Palazzo della Krae · Secondo piano",
+  "width": 933,
+  "height": 1684,
+  "thumb": "systems/dop-foundry-quickstart/assets/scene/palazzo-krae.webp",
+  "active": false,
+  "navigation": false,
+  "padding": 0,
+  "grid": {
+    "type": 0
+  },
+  "tokenVision": false,
+  "ownership": {
+    "default": 0
+  },
+  "initialLevel": "defaultLevel0000",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "_key": "!scenes.levels!KraeBuilding0001.defaultLevel0000",
+      "name": "Secondo piano",
+      "background": {
+        "src": "systems/dop-foundry-quickstart/assets/scene/palazzo-krae.webp"
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 12
+      },
+      "_stats": {
+        "coreVersion": "14.370"
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.370"
+  },
+  "walls": [
+    {
+      "_id": "0e7cc1f36be32748",
+      "_key": "!scenes.walls!KraeBuilding0001.0e7cc1f36be32748",
+      "c": [
+        52,
+        56,
+        93,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7e4b0b0f98458075",
+      "_key": "!scenes.walls!KraeBuilding0001.7e4b0b0f98458075",
+      "c": [
+        93,
+        56,
+        144,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "529b180e55b6ae2c",
+      "_key": "!scenes.walls!KraeBuilding0001.529b180e55b6ae2c",
+      "c": [
+        144,
+        56,
+        203,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "77701fe402f4ad65",
+      "_key": "!scenes.walls!KraeBuilding0001.77701fe402f4ad65",
+      "c": [
+        203,
+        56,
+        277,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "6b99d649c5f88eb8",
+      "_key": "!scenes.walls!KraeBuilding0001.6b99d649c5f88eb8",
+      "c": [
+        277,
+        56,
+        323,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d120dcd77a68ae0e",
+      "_key": "!scenes.walls!KraeBuilding0001.d120dcd77a68ae0e",
+      "c": [
+        323,
+        56,
+        373,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "a83462c35ec1347b",
+      "_key": "!scenes.walls!KraeBuilding0001.a83462c35ec1347b",
+      "c": [
+        373,
+        56,
+        428,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "3e84d0dc6a983954",
+      "_key": "!scenes.walls!KraeBuilding0001.3e84d0dc6a983954",
+      "c": [
+        428,
+        56,
+        502,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "8f1d9cef6eb5a4a9",
+      "_key": "!scenes.walls!KraeBuilding0001.8f1d9cef6eb5a4a9",
+      "c": [
+        502,
+        56,
+        544,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "fde7d4ac9df47033",
+      "_key": "!scenes.walls!KraeBuilding0001.fde7d4ac9df47033",
+      "c": [
+        544,
+        56,
+        596,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "a82b614f550cf817",
+      "_key": "!scenes.walls!KraeBuilding0001.a82b614f550cf817",
+      "c": [
+        596,
+        56,
+        652,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "040c166d66aa0716",
+      "_key": "!scenes.walls!KraeBuilding0001.040c166d66aa0716",
+      "c": [
+        652,
+        56,
+        728,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "13bb5305aa01df06",
+      "_key": "!scenes.walls!KraeBuilding0001.13bb5305aa01df06",
+      "c": [
+        728,
+        56,
+        781,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "739a597d3352a098",
+      "_key": "!scenes.walls!KraeBuilding0001.739a597d3352a098",
+      "c": [
+        781,
+        56,
+        833,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0e9f0225a55f5a13",
+      "_key": "!scenes.walls!KraeBuilding0001.0e9f0225a55f5a13",
+      "c": [
+        833,
+        56,
+        878,
+        56
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "6569543cf00b064d",
+      "_key": "!scenes.walls!KraeBuilding0001.6569543cf00b064d",
+      "c": [
+        52,
+        1631,
+        93,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "669a4619e1bcd587",
+      "_key": "!scenes.walls!KraeBuilding0001.669a4619e1bcd587",
+      "c": [
+        93,
+        1631,
+        145,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "e146726782654803",
+      "_key": "!scenes.walls!KraeBuilding0001.e146726782654803",
+      "c": [
+        145,
+        1631,
+        203,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0d4e45b07c38ac69",
+      "_key": "!scenes.walls!KraeBuilding0001.0d4e45b07c38ac69",
+      "c": [
+        203,
+        1631,
+        277,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "3cd78b319fa7c859",
+      "_key": "!scenes.walls!KraeBuilding0001.3cd78b319fa7c859",
+      "c": [
+        277,
+        1631,
+        317,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ea0b970b3b6fb4fc",
+      "_key": "!scenes.walls!KraeBuilding0001.ea0b970b3b6fb4fc",
+      "c": [
+        317,
+        1631,
+        369,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "2e49c67ca86b6f6f",
+      "_key": "!scenes.walls!KraeBuilding0001.2e49c67ca86b6f6f",
+      "c": [
+        369,
+        1631,
+        428,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7fbcfd41e8639039",
+      "_key": "!scenes.walls!KraeBuilding0001.7fbcfd41e8639039",
+      "c": [
+        428,
+        1631,
+        502,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d6f02ff41561c2cc",
+      "_key": "!scenes.walls!KraeBuilding0001.d6f02ff41561c2cc",
+      "c": [
+        502,
+        1631,
+        553,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "9700f30e8693b6e3",
+      "_key": "!scenes.walls!KraeBuilding0001.9700f30e8693b6e3",
+      "c": [
+        553,
+        1631,
+        605,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ee2cb87a5bed1dd2",
+      "_key": "!scenes.walls!KraeBuilding0001.ee2cb87a5bed1dd2",
+      "c": [
+        605,
+        1631,
+        652,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "319e0be45d6d3af0",
+      "_key": "!scenes.walls!KraeBuilding0001.319e0be45d6d3af0",
+      "c": [
+        652,
+        1631,
+        728,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d98719e0a8e55433",
+      "_key": "!scenes.walls!KraeBuilding0001.d98719e0a8e55433",
+      "c": [
+        728,
+        1631,
+        786,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "5441bc84bce4d797",
+      "_key": "!scenes.walls!KraeBuilding0001.5441bc84bce4d797",
+      "c": [
+        786,
+        1631,
+        838,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "16fc1ee3c329c9a4",
+      "_key": "!scenes.walls!KraeBuilding0001.16fc1ee3c329c9a4",
+      "c": [
+        838,
+        1631,
+        878,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "4c6da1a790f8f22d",
+      "_key": "!scenes.walls!KraeBuilding0001.4c6da1a790f8f22d",
+      "c": [
+        52,
+        56,
+        52,
+        344
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "45a36b7a14d055f7",
+      "_key": "!scenes.walls!KraeBuilding0001.45a36b7a14d055f7",
+      "c": [
+        52,
+        344,
+        52,
+        393
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d9ad79f6f04c126c",
+      "_key": "!scenes.walls!KraeBuilding0001.d9ad79f6f04c126c",
+      "c": [
+        52,
+        393,
+        52,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7e99e6e9cfabe141",
+      "_key": "!scenes.walls!KraeBuilding0001.7e99e6e9cfabe141",
+      "c": [
+        52,
+        581,
+        52,
+        680
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "abf2429846b186b7",
+      "_key": "!scenes.walls!KraeBuilding0001.abf2429846b186b7",
+      "c": [
+        52,
+        680,
+        52,
+        731
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "c828fd21e02fffaf",
+      "_key": "!scenes.walls!KraeBuilding0001.c828fd21e02fffaf",
+      "c": [
+        52,
+        731,
+        52,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "45a0a012b070f8b9",
+      "_key": "!scenes.walls!KraeBuilding0001.45a0a012b070f8b9",
+      "c": [
+        52,
+        881,
+        52,
+        1007
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "26cdc5e379947102",
+      "_key": "!scenes.walls!KraeBuilding0001.26cdc5e379947102",
+      "c": [
+        52,
+        1007,
+        52,
+        1059
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "137c3d455b348ff9",
+      "_key": "!scenes.walls!KraeBuilding0001.137c3d455b348ff9",
+      "c": [
+        52,
+        1059,
+        52,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "329227e379df0143",
+      "_key": "!scenes.walls!KraeBuilding0001.329227e379df0143",
+      "c": [
+        52,
+        1180,
+        52,
+        1237
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "569018786a13e7bd",
+      "_key": "!scenes.walls!KraeBuilding0001.569018786a13e7bd",
+      "c": [
+        52,
+        1237,
+        52,
+        1287
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0194e2d97bc354fe",
+      "_key": "!scenes.walls!KraeBuilding0001.0194e2d97bc354fe",
+      "c": [
+        52,
+        1287,
+        52,
+        1331
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "650e1ea6e61e623b",
+      "_key": "!scenes.walls!KraeBuilding0001.650e1ea6e61e623b",
+      "c": [
+        52,
+        1331,
+        52,
+        1459
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7b200812e27b1899",
+      "_key": "!scenes.walls!KraeBuilding0001.7b200812e27b1899",
+      "c": [
+        52,
+        1459,
+        52,
+        1509
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "00209e917ad227a9",
+      "_key": "!scenes.walls!KraeBuilding0001.00209e917ad227a9",
+      "c": [
+        52,
+        1509,
+        52,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "da9797c053211ba1",
+      "_key": "!scenes.walls!KraeBuilding0001.da9797c053211ba1",
+      "c": [
+        878,
+        56,
+        878,
+        319
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "b4e59442b8b810d0",
+      "_key": "!scenes.walls!KraeBuilding0001.b4e59442b8b810d0",
+      "c": [
+        878,
+        319,
+        878,
+        369
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "cdb1474f7eefc3c1",
+      "_key": "!scenes.walls!KraeBuilding0001.cdb1474f7eefc3c1",
+      "c": [
+        878,
+        369,
+        878,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "8abc5401100c877c",
+      "_key": "!scenes.walls!KraeBuilding0001.8abc5401100c877c",
+      "c": [
+        878,
+        581,
+        878,
+        644
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "3b60adb2fa5b8670",
+      "_key": "!scenes.walls!KraeBuilding0001.3b60adb2fa5b8670",
+      "c": [
+        878,
+        644,
+        878,
+        696
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "3a6717fbd26d495f",
+      "_key": "!scenes.walls!KraeBuilding0001.3a6717fbd26d495f",
+      "c": [
+        878,
+        696,
+        878,
+        781
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "6a3212a73d116964",
+      "_key": "!scenes.walls!KraeBuilding0001.6a3212a73d116964",
+      "c": [
+        878,
+        781,
+        878,
+        831
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d63bb3561246d182",
+      "_key": "!scenes.walls!KraeBuilding0001.d63bb3561246d182",
+      "c": [
+        878,
+        831,
+        878,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "86fd6c821132b2b7",
+      "_key": "!scenes.walls!KraeBuilding0001.86fd6c821132b2b7",
+      "c": [
+        878,
+        881,
+        878,
+        944
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "8c172cccd79cc2de",
+      "_key": "!scenes.walls!KraeBuilding0001.8c172cccd79cc2de",
+      "c": [
+        878,
+        944,
+        878,
+        996
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d2d34fa096c986df",
+      "_key": "!scenes.walls!KraeBuilding0001.d2d34fa096c986df",
+      "c": [
+        878,
+        996,
+        878,
+        1088
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ee041fb0fd1e0895",
+      "_key": "!scenes.walls!KraeBuilding0001.ee041fb0fd1e0895",
+      "c": [
+        878,
+        1088,
+        878,
+        1139
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "e1ed6176746021e2",
+      "_key": "!scenes.walls!KraeBuilding0001.e1ed6176746021e2",
+      "c": [
+        878,
+        1139,
+        878,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0226f6becb285cad",
+      "_key": "!scenes.walls!KraeBuilding0001.0226f6becb285cad",
+      "c": [
+        878,
+        1180,
+        878,
+        1304
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7dec5036b232c729",
+      "_key": "!scenes.walls!KraeBuilding0001.7dec5036b232c729",
+      "c": [
+        878,
+        1304,
+        878,
+        1355
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "efea0f7a9c83de52",
+      "_key": "!scenes.walls!KraeBuilding0001.efea0f7a9c83de52",
+      "c": [
+        878,
+        1355,
+        878,
+        1481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "dfe317c1beaa8578",
+      "_key": "!scenes.walls!KraeBuilding0001.dfe317c1beaa8578",
+      "c": [
+        878,
+        1481,
+        878,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "210e04fa53aba111",
+      "_key": "!scenes.walls!KraeBuilding0001.210e04fa53aba111",
+      "c": [
+        428,
+        56,
+        428,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "c1ab85235d4353c2",
+      "_key": "!scenes.walls!KraeBuilding0001.c1ab85235d4353c2",
+      "c": [
+        428,
+        432,
+        428,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "b51eca0f6e42c753",
+      "_key": "!scenes.walls!KraeBuilding0001.b51eca0f6e42c753",
+      "c": [
+        428,
+        581,
+        428,
+        697
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "066594a952e5dea6",
+      "_key": "!scenes.walls!KraeBuilding0001.066594a952e5dea6",
+      "c": [
+        428,
+        697,
+        428,
+        753
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "a741560a041cff00",
+      "_key": "!scenes.walls!KraeBuilding0001.a741560a041cff00",
+      "c": [
+        428,
+        753,
+        428,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "f53a0329d5b4aeae",
+      "_key": "!scenes.walls!KraeBuilding0001.f53a0329d5b4aeae",
+      "c": [
+        428,
+        881,
+        428,
+        1008
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "dab24c60a2313287",
+      "_key": "!scenes.walls!KraeBuilding0001.dab24c60a2313287",
+      "c": [
+        428,
+        1008,
+        428,
+        1063
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "2cdd98cbe45e64ac",
+      "_key": "!scenes.walls!KraeBuilding0001.2cdd98cbe45e64ac",
+      "c": [
+        428,
+        1063,
+        428,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "6957266d53914613",
+      "_key": "!scenes.walls!KraeBuilding0001.6957266d53914613",
+      "c": [
+        428,
+        1180,
+        428,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "548992a1eaa1599a",
+      "_key": "!scenes.walls!KraeBuilding0001.548992a1eaa1599a",
+      "c": [
+        502,
+        56,
+        502,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "266c07c8e125633e",
+      "_key": "!scenes.walls!KraeBuilding0001.266c07c8e125633e",
+      "c": [
+        502,
+        432,
+        502,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "93a3004b72d699a1",
+      "_key": "!scenes.walls!KraeBuilding0001.93a3004b72d699a1",
+      "c": [
+        502,
+        581,
+        502,
+        697
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7c0b535865b33fef",
+      "_key": "!scenes.walls!KraeBuilding0001.7c0b535865b33fef",
+      "c": [
+        502,
+        697,
+        502,
+        753
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "8c14098cd0575d48",
+      "_key": "!scenes.walls!KraeBuilding0001.8c14098cd0575d48",
+      "c": [
+        502,
+        753,
+        502,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "085f1f3b40d51c34",
+      "_key": "!scenes.walls!KraeBuilding0001.085f1f3b40d51c34",
+      "c": [
+        502,
+        881,
+        502,
+        1008
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "55b287e0c869ba9a",
+      "_key": "!scenes.walls!KraeBuilding0001.55b287e0c869ba9a",
+      "c": [
+        502,
+        1008,
+        502,
+        1063
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "955557fe7a63ce3c",
+      "_key": "!scenes.walls!KraeBuilding0001.955557fe7a63ce3c",
+      "c": [
+        502,
+        1063,
+        502,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d01b957fe36e3c55",
+      "_key": "!scenes.walls!KraeBuilding0001.d01b957fe36e3c55",
+      "c": [
+        502,
+        1180,
+        502,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "72ea5ed98c29fe68",
+      "_key": "!scenes.walls!KraeBuilding0001.72ea5ed98c29fe68",
+      "c": [
+        203,
+        56,
+        203,
+        321
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "43a061e2457cb974",
+      "_key": "!scenes.walls!KraeBuilding0001.43a061e2457cb974",
+      "c": [
+        203,
+        321,
+        203,
+        376
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "aef2a101f529c9ac",
+      "_key": "!scenes.walls!KraeBuilding0001.aef2a101f529c9ac",
+      "c": [
+        203,
+        376,
+        203,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "f91fc745531a125c",
+      "_key": "!scenes.walls!KraeBuilding0001.f91fc745531a125c",
+      "c": [
+        277,
+        56,
+        277,
+        216
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "711457c8f03cc60c",
+      "_key": "!scenes.walls!KraeBuilding0001.711457c8f03cc60c",
+      "c": [
+        277,
+        216,
+        277,
+        271
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "39cbb41aee422f49",
+      "_key": "!scenes.walls!KraeBuilding0001.39cbb41aee422f49",
+      "c": [
+        277,
+        271,
+        277,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "8cc175a79c808d51",
+      "_key": "!scenes.walls!KraeBuilding0001.8cc175a79c808d51",
+      "c": [
+        277,
+        432,
+        277,
+        481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "573b15f80c8a5bb0",
+      "_key": "!scenes.walls!KraeBuilding0001.573b15f80c8a5bb0",
+      "c": [
+        277,
+        481,
+        277,
+        536
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "29f3af0852f2f34a",
+      "_key": "!scenes.walls!KraeBuilding0001.29f3af0852f2f34a",
+      "c": [
+        277,
+        536,
+        277,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "148705b25c14e024",
+      "_key": "!scenes.walls!KraeBuilding0001.148705b25c14e024",
+      "c": [
+        652,
+        56,
+        652,
+        273
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "b21b5c9a1167ce4c",
+      "_key": "!scenes.walls!KraeBuilding0001.b21b5c9a1167ce4c",
+      "c": [
+        652,
+        273,
+        652,
+        328
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "ba0f0752bcbeafca",
+      "_key": "!scenes.walls!KraeBuilding0001.ba0f0752bcbeafca",
+      "c": [
+        652,
+        328,
+        652,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0ac35afbb43c7f79",
+      "_key": "!scenes.walls!KraeBuilding0001.0ac35afbb43c7f79",
+      "c": [
+        652,
+        432,
+        652,
+        481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "f0100bb5450809c8",
+      "_key": "!scenes.walls!KraeBuilding0001.f0100bb5450809c8",
+      "c": [
+        652,
+        481,
+        652,
+        536
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "4fecf0dd418df65d",
+      "_key": "!scenes.walls!KraeBuilding0001.4fecf0dd418df65d",
+      "c": [
+        652,
+        536,
+        652,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ce89392422966388",
+      "_key": "!scenes.walls!KraeBuilding0001.ce89392422966388",
+      "c": [
+        728,
+        56,
+        728,
+        332
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "1e4913267614dda2",
+      "_key": "!scenes.walls!KraeBuilding0001.1e4913267614dda2",
+      "c": [
+        728,
+        332,
+        728,
+        387
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "0275bebeec1ea2f9",
+      "_key": "!scenes.walls!KraeBuilding0001.0275bebeec1ea2f9",
+      "c": [
+        728,
+        387,
+        728,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "cdb96ddc1d5bdaaf",
+      "_key": "!scenes.walls!KraeBuilding0001.cdb96ddc1d5bdaaf",
+      "c": [
+        203,
+        1180,
+        203,
+        1235
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "aea6bf86c5c3d667",
+      "_key": "!scenes.walls!KraeBuilding0001.aea6bf86c5c3d667",
+      "c": [
+        203,
+        1235,
+        203,
+        1289
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "9d79757b8de8f631",
+      "_key": "!scenes.walls!KraeBuilding0001.9d79757b8de8f631",
+      "c": [
+        203,
+        1289,
+        203,
+        1331
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d9e142e4b6f91c46",
+      "_key": "!scenes.walls!KraeBuilding0001.d9e142e4b6f91c46",
+      "c": [
+        203,
+        1331,
+        203,
+        1485
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "b12ec0c6c8e984ca",
+      "_key": "!scenes.walls!KraeBuilding0001.b12ec0c6c8e984ca",
+      "c": [
+        203,
+        1485,
+        203,
+        1540
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "74b18684e97a8065",
+      "_key": "!scenes.walls!KraeBuilding0001.74b18684e97a8065",
+      "c": [
+        203,
+        1540,
+        203,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "eafcd9d251c6c57a",
+      "_key": "!scenes.walls!KraeBuilding0001.eafcd9d251c6c57a",
+      "c": [
+        277,
+        1180,
+        277,
+        1388
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "9cc84862b6fad296",
+      "_key": "!scenes.walls!KraeBuilding0001.9cc84862b6fad296",
+      "c": [
+        277,
+        1388,
+        277,
+        1443
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "4de6a2451b0451b2",
+      "_key": "!scenes.walls!KraeBuilding0001.4de6a2451b0451b2",
+      "c": [
+        277,
+        1443,
+        277,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "1e3e7de7a62b5dc1",
+      "_key": "!scenes.walls!KraeBuilding0001.1e3e7de7a62b5dc1",
+      "c": [
+        652,
+        1180,
+        652,
+        1425
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "71b882f8c54f3fee",
+      "_key": "!scenes.walls!KraeBuilding0001.71b882f8c54f3fee",
+      "c": [
+        652,
+        1425,
+        652,
+        1481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "ebc13ba68148927f",
+      "_key": "!scenes.walls!KraeBuilding0001.ebc13ba68148927f",
+      "c": [
+        652,
+        1481,
+        652,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7484c68a1213f89f",
+      "_key": "!scenes.walls!KraeBuilding0001.7484c68a1213f89f",
+      "c": [
+        728,
+        1180,
+        728,
+        1309
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "c0c62f3b53b47ddf",
+      "_key": "!scenes.walls!KraeBuilding0001.c0c62f3b53b47ddf",
+      "c": [
+        728,
+        1309,
+        728,
+        1365
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "6ce6ad36c272a634",
+      "_key": "!scenes.walls!KraeBuilding0001.6ce6ad36c272a634",
+      "c": [
+        728,
+        1365,
+        728,
+        1481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "9679ed35cab29ae5",
+      "_key": "!scenes.walls!KraeBuilding0001.9679ed35cab29ae5",
+      "c": [
+        728,
+        1481,
+        728,
+        1549
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "8b589894c14d2749",
+      "_key": "!scenes.walls!KraeBuilding0001.8b589894c14d2749",
+      "c": [
+        728,
+        1549,
+        728,
+        1604
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "df5477d50cb64cf8",
+      "_key": "!scenes.walls!KraeBuilding0001.df5477d50cb64cf8",
+      "c": [
+        728,
+        1604,
+        728,
+        1631
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "4cf9c9494c479cf2",
+      "_key": "!scenes.walls!KraeBuilding0001.4cf9c9494c479cf2",
+      "c": [
+        52,
+        581,
+        203,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "9df9338659951ac7",
+      "_key": "!scenes.walls!KraeBuilding0001.9df9338659951ac7",
+      "c": [
+        203,
+        581,
+        213,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "4fe1d74a0509e781",
+      "_key": "!scenes.walls!KraeBuilding0001.4fe1d74a0509e781",
+      "c": [
+        213,
+        581,
+        268,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "0a4a20a1f3d08451",
+      "_key": "!scenes.walls!KraeBuilding0001.0a4a20a1f3d08451",
+      "c": [
+        268,
+        581,
+        277,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "56e36a7b86dac83e",
+      "_key": "!scenes.walls!KraeBuilding0001.56e36a7b86dac83e",
+      "c": [
+        277,
+        581,
+        428,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "d9ee846008ac24a0",
+      "_key": "!scenes.walls!KraeBuilding0001.d9ee846008ac24a0",
+      "c": [
+        502,
+        581,
+        652,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "340daafc11fd0392",
+      "_key": "!scenes.walls!KraeBuilding0001.340daafc11fd0392",
+      "c": [
+        652,
+        581,
+        662,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "9547d08683129582",
+      "_key": "!scenes.walls!KraeBuilding0001.9547d08683129582",
+      "c": [
+        662,
+        581,
+        716,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "a457e80b2c2e5142",
+      "_key": "!scenes.walls!KraeBuilding0001.a457e80b2c2e5142",
+      "c": [
+        716,
+        581,
+        728,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "fce097ae36a74572",
+      "_key": "!scenes.walls!KraeBuilding0001.fce097ae36a74572",
+      "c": [
+        728,
+        581,
+        878,
+        581
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "2790859dbb4748a3",
+      "_key": "!scenes.walls!KraeBuilding0001.2790859dbb4748a3",
+      "c": [
+        52,
+        881,
+        428,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "7417ad608d419047",
+      "_key": "!scenes.walls!KraeBuilding0001.7417ad608d419047",
+      "c": [
+        502,
+        881,
+        878,
+        881
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "18bb1b0973039f34",
+      "_key": "!scenes.walls!KraeBuilding0001.18bb1b0973039f34",
+      "c": [
+        52,
+        1180,
+        203,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "0432d6941c80d719",
+      "_key": "!scenes.walls!KraeBuilding0001.0432d6941c80d719",
+      "c": [
+        203,
+        1180,
+        213,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "74c0d872d03d487f",
+      "_key": "!scenes.walls!KraeBuilding0001.74c0d872d03d487f",
+      "c": [
+        213,
+        1180,
+        268,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "e9e92d06e70e808f",
+      "_key": "!scenes.walls!KraeBuilding0001.e9e92d06e70e808f",
+      "c": [
+        268,
+        1180,
+        277,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "e11e61d3c1be4baa",
+      "_key": "!scenes.walls!KraeBuilding0001.e11e61d3c1be4baa",
+      "c": [
+        277,
+        1180,
+        428,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "00a362e1072c604d",
+      "_key": "!scenes.walls!KraeBuilding0001.00a362e1072c604d",
+      "c": [
+        502,
+        1180,
+        652,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "2974e5a1ca2ab4dc",
+      "_key": "!scenes.walls!KraeBuilding0001.2974e5a1ca2ab4dc",
+      "c": [
+        652,
+        1180,
+        662,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "2c6f1d970efedefb",
+      "_key": "!scenes.walls!KraeBuilding0001.2c6f1d970efedefb",
+      "c": [
+        662,
+        1180,
+        716,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "6443a89521a3256a",
+      "_key": "!scenes.walls!KraeBuilding0001.6443a89521a3256a",
+      "c": [
+        716,
+        1180,
+        728,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "f71d4ce7457edb69",
+      "_key": "!scenes.walls!KraeBuilding0001.f71d4ce7457edb69",
+      "c": [
+        728,
+        1180,
+        878,
+        1180
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "734133d3979974c7",
+      "_key": "!scenes.walls!KraeBuilding0001.734133d3979974c7",
+      "c": [
+        277,
+        432,
+        428,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "c77390d068d1cd0f",
+      "_key": "!scenes.walls!KraeBuilding0001.c77390d068d1cd0f",
+      "c": [
+        502,
+        432,
+        652,
+        432
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "1e5df52bdded37c4",
+      "_key": "!scenes.walls!KraeBuilding0001.1e5df52bdded37c4",
+      "c": [
+        52,
+        1331,
+        203,
+        1331
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "74c41d20ac9d61fd",
+      "_key": "!scenes.walls!KraeBuilding0001.74c41d20ac9d61fd",
+      "c": [
+        728,
+        1481,
+        878,
+        1481
+      ],
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    }
+  ],
+  "flags": {
+    "world": {
+      "dopKraeWallsVersion": 1
+    }
+  }
+}
