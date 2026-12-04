@@ -1,3 +1,4 @@
+import {migrateCharacterInventory} from "./module/inventory.mjs";
 import {attacks} from "./module/attack-tables.mjs";
 import {ATTRIBUTES, SKILLS} from "./module/skills.mjs";
 import {dicePoolMarkup} from "./module/dice.mjs";
@@ -8,12 +9,16 @@ const resource = () => new SchemaField({value: integer(), max: integer()});
 const scores = entries => new SchemaField(Object.fromEntries(entries.map(({id}) => [id, integer()])));
 
 class Character extends foundry.abstract.TypeDataModel {
+  static migrateData(source) {
+    return super.migrateData(migrateCharacterInventory(source));
+  }
+
   static defineSchema() {
     return {
       role: new StringField(), age: integer(), reputation: integer(), armor: integer(),
       capacity: integer(), hp: resource(), sanity: resource(), radiation: integer(), eridation: integer(),
       attributes: scores(ATTRIBUTES), skills: scores(SKILLS), security: new StringField(),
-      notes: new StringField(), initiativeBonus: integer()
+      inventory: new StringField(), notes: new StringField(), initiativeBonus: integer()
     };
   }
 }
