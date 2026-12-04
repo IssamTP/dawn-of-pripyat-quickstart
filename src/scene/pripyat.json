@@ -27,7 +27,13 @@
       "elevation": {
         "bottom": 0,
         "top": 12
+      },
+      "_stats": {
+        "coreVersion": "14.370"
       }
     }
-  ]
+  ],
+  "_stats": {
+    "coreVersion": "14.370"
+  }
 }

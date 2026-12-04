@@ -1,3 +1,4 @@
+import {restoreSceneBackgrounds} from "./module/scene-backgrounds.mjs";
 import {inventoryChecks, migrateCharacterInventory} from "./module/inventory.mjs";
 import {attacks} from "./module/attack-tables.mjs";
 import {ATTRIBUTES, SKILLS} from "./module/skills.mjs";
@@ -117,3 +118,5 @@ Hooks.once("init", () => {
   foundry.applications.apps.DocumentSheetConfig.registerSheet(Actor, "dop-foundry-quickstart", Sheet,
     {types: ["character"], makeDefault: true, label: "Personaggio quickstart"});
 });
+
+Hooks.once("ready", restoreSceneBackgrounds);
