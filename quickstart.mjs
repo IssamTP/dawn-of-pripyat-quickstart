@@ -1,9 +1,9 @@
 import {addKraeWalls} from "./module/krae-walls.mjs";
 import {restoreSceneBackgrounds} from "./module/scene-backgrounds.mjs";
 import {inventoryChecks, migrateCharacterInventory} from "./module/inventory.mjs";
-import {attacks} from "./module/attack-tables.mjs";
+import {renderTokenAttacks, tableAttackLabel} from "./module/token-attacks.mjs";
 import {ATTRIBUTES, SKILLS} from "./module/skills.mjs";
-import {dicePoolMarkup} from "./module/dice.mjs";
+import {rollCheck, rollTableAttack} from "./module/rolls.mjs";
 
 const {NumberField, StringField, SchemaField} = foundry.data.fields;
 const integer = (initial = 0) => new NumberField({initial, integer: true, min: 0, required: true, nullable: false});
@@ -64,15 +64,8 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
     const itemName = button.dataset.item;
     const item = itemName && inventoryChecks(data.inventory).find(check => check.name === itemName);
     if (itemName && !item) return;
-    const skill = SKILLS.find(s => s.id === (item?.skill ?? button.dataset.skill));
-    if (!skill || (skill.kind === "advanced" && !data.skills[skill.id])) return;
     const modifier = Number(this.element.querySelector("[data-modifier]").value);
-    const pool = this.actor.type === "encounter" ? data.skills[skill.id]
-      : data.attributes[skill.attribute] + data.skills[skill.id] + Number(data.security === skill.id);
-    const dice = pool + modifier + (item?.bonus ?? 0);
-    if (!Number.isSafeInteger(dice) || dice < 1) return ui.notifications.warn("La prova richiede almeno un dado.");
-    const roll = await new Roll(dice + "d6").evaluate();
-    await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: [item?.name, skill.label, item?.condition, item?.modifierLabel].filter(Boolean).join(" · ") + dicePoolMarkup(roll)});
+    return rollCheck(this.actor, item?.skill ?? button.dataset.skill, {item, modifier});
   }
 }
 
@@ -82,17 +75,14 @@ class EncounterSheet extends Sheet {
 
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
+    context.tableAttackLabel = tableAttackLabel(this.actor.system.attack);
     context.attributes = context.attributes.filter(attribute => attribute.value > 0);
     context.skills = context.skills.filter(skill => skill.value > 0);
     return context;
   }
 
   static async attack() {
-    const table = attacks[this.actor.system.attack];
-    if (!table) return;
-    const roll = await new Roll("3d6").evaluate();
-    const [, outcome] = table.find(([upper]) => roll.total <= upper);
-    await roll.toMessage({speaker: ChatMessage.getSpeaker({actor: this.actor}), flavor: outcome});
+    return rollTableAttack(this.actor);
   }
 }
 
@@ -107,6 +97,8 @@ class Combat extends foundry.documents.Combat {
       || ((b.actor?.system.skills?.dexterity ?? 0) - (a.actor?.system.skills?.dexterity ?? 0));
   }
 }
+
+Hooks.on("renderTokenHUD", renderTokenAttacks);
 
 Hooks.once("init", () => {
   CONFIG.Actor.dataModels.character = Character;

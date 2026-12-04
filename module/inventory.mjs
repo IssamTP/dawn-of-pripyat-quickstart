@@ -19,6 +19,8 @@ export function migrateCharacterInventory(source) {
 
 const itemChecks = [
   ["Pistola semiautomatica", "rangedCombat", 0],
+  ["AK47 migliorato", "rangedCombat", 0],
+  ["AN-94 Nikonov migliorato", "rangedCombat", 0],
   ["SMG pesante", "rangedCombat", 0],
   ["Coltello da guerra/machete", "meleeCombat", 0],
   ["Coltello", "meleeCombat", 0],

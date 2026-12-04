@@ -21,7 +21,7 @@
   <div class="skills">{{#each skills}}
     <button type="button" data-action="check" data-skill="{{id}}">{{label}} · {{value}}d6</button>
   {{/each}}</div>
-  {{#if system.attack}}<button type="button" data-action="attack">Attacco · 3d6</button>{{/if}}
+  {{#if system.attack}}<button type="button" data-action="attack">{{tableAttackLabel}}</button>{{/if}}
   <h3>Equipaggiamento e note del GM</h3>
   <textarea name="system.notes" rows="4">{{system.notes}}</textarea>
 </section>
