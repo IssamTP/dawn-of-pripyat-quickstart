@@ -19,5 +19,10 @@ export async function rollTableAttack(actor, token) {
   if (!table) return;
   const roll = await new Roll("3d6").evaluate();
   const [, outcome] = table.find(([upper]) => roll.total <= upper);
-  await roll.toMessage({speaker: ChatMessage.getSpeaker({actor, token}), flavor: outcome});
+  const message = {speaker: ChatMessage.getSpeaker({actor, token}), flavor: outcome};
+  if (actor.system.attack === "swallower") {
+    message.flavor = "Attacco dell’Inghiottitore";
+    message.content = dicePoolMarkup(roll, {tableOutcome: outcome});
+  }
+  await roll.toMessage(message);
 }
