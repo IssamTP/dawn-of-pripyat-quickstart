@@ -40,6 +40,11 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
   };
   static PARTS = {main: {template: "systems/dop-foundry-quickstart/templates/character.hbs", scrollable: [""]}};
 
+  get title() {
+    if (this.actor.type === "character") return `Dawn of Pripyat | ${this.actor.name}`;
+    return super.title;
+  }
+
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     const system = this.actor.system;
