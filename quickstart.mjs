@@ -1,3 +1,4 @@
+import {addKraeWalls} from "./module/krae-walls.mjs";
 import {restoreSceneBackgrounds} from "./module/scene-backgrounds.mjs";
 import {inventoryChecks, migrateCharacterInventory} from "./module/inventory.mjs";
 import {attacks} from "./module/attack-tables.mjs";
@@ -119,4 +120,7 @@ Hooks.once("init", () => {
     {types: ["character"], makeDefault: true, label: "Personaggio quickstart"});
 });
 
-Hooks.once("ready", restoreSceneBackgrounds);
+Hooks.once("ready", async () => {
+  await restoreSceneBackgrounds();
+  await addKraeWalls();
+});
