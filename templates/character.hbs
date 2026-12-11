@@ -11,6 +11,16 @@
     <label>Armatura <input type="number" min="0" name="system.armor" value="{{system.armor}}"></label>
     <label>Bonus iniziativa <input type="number" min="0" name="system.initiativeBonus" value="{{system.initiativeBonus}}"></label>
   </div>
+  {{#if strokeOfLuck}}
+  <section class="stroke-of-luck">
+    <h3>Colpo di Fortuna</h3>
+    <strong>{{strokeOfLuck.name}}</strong>
+    {{#if strokeOfLuck.effect}}<p>{{strokeOfLuck.effect}}</p>{{/if}}
+    {{#if canShareLuck}}
+    <button type="button" data-action="shareLuck">Mostra in chat</button>
+    {{/if}}
+  </section>
+  {{/if}}
   <h3>Prove di abilità</h3>
   <label>Modificatore al tiro <input type="number" step="1" data-modifier value="0"></label>
   <label><input type="checkbox" data-no-destiny> Prova senza Destino (es. difesa contrapposta o tiro fatale)</label>

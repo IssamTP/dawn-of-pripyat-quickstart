@@ -1,3 +1,4 @@
+import {readStrokeOfLuck, showStrokeOfLuck} from "./module/luck.mjs";
 import {renderWeaponHit} from "./module/damage.mjs";
 import {renderDestiny} from "./module/destiny.mjs";
 import {addKraeWalls} from "./module/krae-walls.mjs";
@@ -40,7 +41,7 @@ class Encounter extends foundry.abstract.TypeDataModel {
 class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ActorSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["dop-quickstart"], position: {width: 600, height: 680},
-    form: {submitOnChange: true}, actions: {check: Sheet.rollSkill}
+    form: {submitOnChange: true}, actions: {check: Sheet.rollSkill, shareLuck: Sheet.shareLuck}
   };
   static PARTS = {main: {template: "systems/dop-foundry-quickstart/templates/character.hbs", scrollable: [""]}};
 
@@ -56,9 +57,16 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
       const skill = SKILLS.find(s => s.id === item.skill);
       return {...item, label: skill.label, available: skill.kind === "base" || system.skills[skill.id] > 0};
     });
-    return {...context, system, inventoryChecks: items, attributes: ATTRIBUTES.map(a => ({...a, value: system.attributes[a.id]})),
+    return {...context, system, inventoryChecks: items,
+      strokeOfLuck: this.actor.type === "character" ? readStrokeOfLuck(system.notes) : null,
+      canShareLuck: this.actor.isOwner,
+      attributes: ATTRIBUTES.map(a => ({...a, value: system.attributes[a.id]})),
       skills: SKILLS.map(s => ({...s, value: system.skills[s.id], secure: system.security === s.id,
         available: s.kind === "base" || system.skills[s.id] > 0}))};
+  }
+
+  static async shareLuck() {
+    await showStrokeOfLuck(this.actor);
   }
 
   static async rollSkill(event, button) {

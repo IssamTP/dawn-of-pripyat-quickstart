@@ -2,6 +2,8 @@
 .dop-quickstart .tracks, .dop-quickstart .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin: .8rem 0; }
 .dop-quickstart input[type=number] { width: 3.7rem; }
 .dop-quickstart label { display: flex; gap: .4rem; align-items: center; }
+.dop-quickstart .stroke-of-luck { margin: .8rem 0; padding: .6rem .8rem; border-inline-start: .2rem solid currentColor; }
+.dop-quickstart .stroke-of-luck p { margin: .35rem 0 .6rem; }
 .dop-quickstart textarea { width: 100%; }
 .dop-roll-dice .dop-die { display: inline-block; padding: .15em .4em; }
 .dop-roll-dice .is-success { font-weight: bold; border: 1px solid currentColor; }
