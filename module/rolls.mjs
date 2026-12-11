@@ -1,8 +1,9 @@
+import {destinyFlags} from "./destiny.mjs";
 import {SKILLS} from "./skills.mjs";
 import {dicePoolMarkup} from "./dice.mjs";
 import {attacks} from "./attack-tables.mjs";
 
-export async function rollCheck(actor, skillId, {item, modifier = 0, token} = {}) {
+export async function rollCheck(actor, skillId, {item, modifier = 0, token, allowDestiny = true} = {}) {
   const data = actor.system;
   const skill = SKILLS.find(s => s.id === skillId);
   if (!skill || (skill.kind === "advanced" && !data.skills[skill.id])) return;
@@ -11,7 +12,7 @@ export async function rollCheck(actor, skillId, {item, modifier = 0, token} = {}
   const dice = pool + modifier + (item?.bonus ?? 0);
   if (!Number.isSafeInteger(dice) || dice < 1) return ui.notifications.warn("La prova richiede almeno un dado.");
   const roll = await new Roll(dice + "d6").evaluate();
-  await roll.toMessage({speaker: ChatMessage.getSpeaker({actor, token}), flavor: [item?.name, skill.label, item?.condition, item?.modifierLabel].filter(Boolean).join(" · ") + dicePoolMarkup(roll)});
+  await roll.toMessage({flags: destinyFlags(actor, roll, allowDestiny), speaker: ChatMessage.getSpeaker({actor, token}), flavor: [item?.name, skill.label, item?.condition, item?.modifierLabel].filter(Boolean).join(" · ") + dicePoolMarkup(roll)});
 }
 
 export async function rollTableAttack(actor, token) {

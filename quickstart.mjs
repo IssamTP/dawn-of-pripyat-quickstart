@@ -1,3 +1,4 @@
+import {renderDestiny} from "./module/destiny.mjs";
 import {addKraeWalls} from "./module/krae-walls.mjs";
 import {restoreSceneBackgrounds} from "./module/scene-backgrounds.mjs";
 import {inventoryChecks, migrateCharacterInventory} from "./module/inventory.mjs";
@@ -65,7 +66,8 @@ class Sheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.
     const item = itemName && inventoryChecks(data.inventory).find(check => check.name === itemName);
     if (itemName && !item) return;
     const modifier = Number(this.element.querySelector("[data-modifier]").value);
-    return rollCheck(this.actor, item?.skill ?? button.dataset.skill, {item, modifier});
+    const allowDestiny = !this.element.querySelector("[data-no-destiny]")?.checked;
+    return rollCheck(this.actor, item?.skill ?? button.dataset.skill, {item, modifier, allowDestiny});
   }
 }
 
@@ -98,6 +100,7 @@ class Combat extends foundry.documents.Combat {
   }
 }
 
+Hooks.on("renderChatMessageHTML", renderDestiny);
 Hooks.on("renderTokenHUD", renderTokenAttacks);
 
 Hooks.once("init", () => {

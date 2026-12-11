@@ -13,6 +13,7 @@
   </div>
   <h3>Prove di abilità</h3>
   <label>Modificatore al tiro <input type="number" step="1" data-modifier value="0"></label>
+  <label><input type="checkbox" data-no-destiny> Prova senza Destino (es. difesa contrapposta o tiro fatale)</label>
   <div class="skills">{{#each skills}}
     <button type="button" data-action="check" data-skill="{{id}}" {{#unless available}}disabled{{/unless}}>{{label}} {{value}}{{#if secure}} · S{{/if}}</button>
   {{/each}}</div>
