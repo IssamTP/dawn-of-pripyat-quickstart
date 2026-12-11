@@ -1,0 +1,64 @@
+{
+  "_id": "DopMasterGuide01",
+  "name": "Guida del master",
+  "ownership": {
+    "default": 0
+  },
+  "pages": [
+    {
+      "_id": "DopGuideSetup001",
+      "name": "Preparare la sessione",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>I riferimenti si intendono alle pagine dell’edizione italiana del Quickstart. Apri i collegamenti ai compendi e importa nel mondo i documenti che userai.</p><ol><li>Importa i PG scelti e assegna a ciascun giocatore il permesso di proprietario sulla propria scheda.</li><li>Importa le scene che userai e colloca i token. Attiva una scena quando vuoi mostrarla al gruppo.</li><li>Importa i profili degli avversari e trascinali sulla mappa. Usa il clic destro sul token per aprire le scorciatoie di attacco.</li></ol><h2>Squadra della Rassvet</h2><p>Presentazione del gruppo e schede nel PDF, pp. 94–101.</p><ul><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.ee1f600b2d27f6c2]{Vitaly Azarov}</li><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.e0a9db4f6cf0ba4e]{Madalina Rogova}</li><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.9ef1207ee25c86fe]{Boris Zubarev}</li><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.843f2cddb0e6311f]{Galina Kharitonova}</li><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.0372533e7e092f4d]{Leonid Bezrukov}</li><li>@UUID[Compendium.dop-foundry-quickstart.pregenerati.Actor.94eab60bfb05a22e]{Agnieszka Kolesnikov}</li></ul>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!DopMasterGuide01.DopGuideSetup001"
+    },
+    {
+      "_id": "DopGuideStory001",
+      "name": "Lo scienziato di Pripyat",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Leggi il capitolo 4, pp. 71–93, prima di condurre la sessione. Usa questa pagina per ritrovare scene, profili e riferimenti durante il gioco.</p><h2>Atto 1 · Missione e avvicinamento</h2><p>Briefing e incontri in viaggio alle pp. 74–83. Per orientarti in città, apri @UUID[Compendium.dop-foundry-quickstart.scene.Scene.PripyatCity00001]{Pripyat} e la legenda delle pp. 102–103.</p><ul><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.04889d54c5325889]{Timur Sozonov} · p. 77</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.848ae7f35852b88f]{Soldato Lysenko} · p. 77</li><li>Fauna locale · pp. 78–79</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.756eb325198b48ca]{Vurdalak piccolo}, @UUID[Compendium.dop-foundry-quickstart.incontri.Actor.d8fa460fa40e5469]{Vurdalak medio} e @UUID[Compendium.dop-foundry-quickstart.incontri.Actor.56d5db19d17f88ec]{Vurdalak grande} · pp. 80–82</li></ul><h2>Atto 2 · Il palazzo della Krae</h2><p>Arrivo ed esplorazione alle pp. 84–90. Apri @UUID[Compendium.dop-foundry-quickstart.scene.Scene.KraeBuilding0001]{Palazzo della Krae · Secondo piano} per seguire la planimetria di p. 106.</p><ul><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.56242cc342c288a2]{Dottor Podolski} · pp. 88–89</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.5a5f6ca0efa1d1bb]{Inghiottitore} · pp. 89–91</li></ul><h2>Atto 3 · Il ritorno</h2><p>Consulta le pp. 92–93 per l’inseguimento e la chiusura. Per la pattuglia usa @UUID[Compendium.dop-foundry-quickstart.incontri.Actor.56697da306c5d395]{Soldato della Ruka}.</p>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!DopMasterGuide01.DopGuideStory001"
+    },
+    {
+      "_id": "DopGuideHome0001",
+      "name": "Condurre una storia propria",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ol><li>Scegli una missione per la Rassvet e decidi che cosa la rende urgente.</li><li>Usa @UUID[Compendium.dop-foundry-quickstart.scene.Scene.PripyatCity00001]{Pripyat} per la ricognizione o parti da una scena vuota. Se il gruppo deve entrare in un edificio, puoi duplicare @UUID[Compendium.dop-foundry-quickstart.scene.Scene.KraeBuilding0001]{Palazzo della Krae · Secondo piano} dal pannello Scene e riadattarla.</li><li>Duplica un attore già importato per cambiare nome e ruolo. Per esempio, @UUID[Compendium.dop-foundry-quickstart.incontri.Actor.56697da306c5d395]{Soldato della Ruka} può diventare una sentinella di un altro gruppo. Mantieni i valori del profilo come base.</li></ol><h2>Fauna pronta da usare</h2><p>Profili e tabella attacchi alle pp. 78–79.</p><ul><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.c3260e62e8909720]{Cane piccolo}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.fac7feece1ec5843]{Cane grande}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.8dc21f79d3245a3b]{Cavallo}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.a2758f06a778736d]{Cinghiale}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.dcd97fcae2ba10d2]{Leopardo}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.0efd69678fa13887]{Lupo}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.4562f32e913d8989]{Orso}</li><li>@UUID[Compendium.dop-foundry-quickstart.incontri.Actor.029c3874caf17890]{Tigre siberiana}</li></ul>"
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!DopMasterGuide01.DopGuideHome0001"
+    }
+  ],
+  "_key": "!journal!DopMasterGuide01"
+}

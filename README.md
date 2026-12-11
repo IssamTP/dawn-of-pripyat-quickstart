@@ -16,6 +16,10 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 
 **Colpo di Fortuna.** In cima alla scheda di ogni pregenerato trovi il nome e l’effetto del suo Colpo di Fortuna. Con **Mostra in chat** puoi farlo leggere al tavolo.
 
+## Diario del master
+
+Apri **Quickstart · Diario del master** nei compendi. La **Guida del master** collega scene, PG e avversari, indica le pagine del Quickstart da consultare e spiega come riutilizzare i profili in una storia tua.
+
 ## Scene dell’avventura
 
 Il compendio **Lo scienziato di Pripyat · Scene** contiene la mappa della città (pagine 102–103 del quickstart) e il secondo piano del palazzo della Krae (pagina 106). Come master, importa la scena nel mondo, aprila per controllarla e attivala quando vuoi mostrarla ai giocatori. La mappa della città include la legenda originale dei luoghi. La planimetria è senza griglia e puoi collocarvi i token del gruppo.

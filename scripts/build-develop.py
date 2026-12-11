@@ -45,12 +45,15 @@ with tempfile.TemporaryDirectory(dir=out) as tmp:
         if path.suffix in {".mjs", ".hbs", ".css", ".json"}:
             path.write_text(path.read_text().replace(stable_id, dev_id))
     for pack in manifest["packs"]:
-        pack["system"] = dev_id
+        if pack.get("system") == stable_id:
+            pack["system"] = dev_id
         source = root / "src" / pack["name"]
         documents = staging / "src" / pack["name"]
         shutil.copytree(source, documents)
         for path in documents.rglob("*.json"):
-            path.write_text(path.read_text().replace("systems/" + stable_id + "/", "systems/" + dev_id + "/"))
+            contents = path.read_text().replace(f"systems/{stable_id}/", f"systems/{dev_id}/")
+            contents = contents.replace(f"Compendium.{stable_id}.", f"Compendium.{dev_id}.")
+            path.write_text(contents)
         destination = package / pack["path"]
         destination.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["fvtt", "package", "pack",

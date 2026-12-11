@@ -55,6 +55,17 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "diario",
+      "label": "Quickstart · Diario del master",
+      "path": "packs/diario",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "url": "https://github.com/IssamTP/dawn-of-pripyat-quickstart",
