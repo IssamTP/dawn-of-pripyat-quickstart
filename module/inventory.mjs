@@ -18,13 +18,13 @@ export function migrateCharacterInventory(source) {
 }
 
 const itemChecks = [
-  ["Pistola semiautomatica", "rangedCombat", 0],
-  ["AK47 migliorato", "rangedCombat", 0],
-  ["AN-94 Nikonov migliorato", "rangedCombat", 0],
-  ["SMG pesante", "rangedCombat", 0],
-  ["Coltello da guerra/machete", "meleeCombat", 0],
-  ["Coltello", "meleeCombat", 0],
-  ["Tirapugni", "meleeCombat", 0],
+  ["Pistola semiautomatica", "rangedCombat", 0, undefined, {damage: 2, critical: 2}],
+  ["AK47 migliorato", "rangedCombat", 0, undefined, {damage: 3, critical: 2}],
+  ["AN-94 Nikonov migliorato", "rangedCombat", 0, undefined, {damage: 3, critical: 2}],
+  ["SMG pesante", "rangedCombat", 0, undefined, {damage: 2, critical: 2}],
+  ["Coltello da guerra/machete", "meleeCombat", 0, undefined, {damage: 1, critical: 2}],
+  ["Coltello", "meleeCombat", 0, undefined, {damage: 2, critical: 2}],
+  ["Tirapugni", "meleeCombat", 0, undefined, {damage: 2, critical: 3}],
   ["Kit di pronto soccorso", "firstAid", 2],
   ["Kit Trauma", "firstAid", 2],
   ["Binocolo", "perception", 1],
@@ -37,7 +37,7 @@ export function inventoryChecks(inventory = "") {
   const names = new Set(inventory.split("\n").map(line =>
     line.split("(")[0].trim().replace(/\.$/, "").toLowerCase()));
   return itemChecks.filter(([name]) => names.has(name.toLowerCase()))
-    .map(([name, skill, bonus, condition]) => ({
-      name, skill, bonus, condition, modifierLabel: bonus > 0 ? "+" + bonus : bonus || ""
+    .map(([name, skill, bonus, condition, weapon]) => ({
+      name, skill, bonus, condition, weapon, modifierLabel: bonus > 0 ? "+" + bonus : bonus || ""
     }));
 }

@@ -1,3 +1,4 @@
+import {renderWeaponHit} from "./module/damage.mjs";
 import {renderDestiny} from "./module/destiny.mjs";
 import {addKraeWalls} from "./module/krae-walls.mjs";
 import {restoreSceneBackgrounds} from "./module/scene-backgrounds.mjs";
@@ -101,6 +102,7 @@ class Combat extends foundry.documents.Combat {
 }
 
 Hooks.on("renderChatMessageHTML", renderDestiny);
+Hooks.on("renderChatMessageHTML", renderWeaponHit);
 Hooks.on("renderTokenHUD", renderTokenAttacks);
 
 Hooks.once("init", () => {

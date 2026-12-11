@@ -8,7 +8,9 @@ export function destinyFlags(actor, roll, allowed) {
 }
 
 function canReroll(message) {
-  return message.isAuthor && message.isContentVisible && message.getFlag(game.system.id, "destiny") === "available";
+  const hit = message.getFlag(game.system.id, "weaponHit");
+  return message.isAuthor && message.isContentVisible && !hit?.prepared && !hit?.resolved &&
+    message.getFlag(game.system.id, "destiny") === "available";
 }
 
 export function renderDestiny(message, element) {
@@ -30,6 +32,7 @@ export function renderDestiny(message, element) {
       const successes = kept + results.filter(die => die.result === 6).length;
       const cost = results.some(die => die.result === 1) ? " · +1 Eridazione da segnare sulla scheda" : "";
       const summary = dicePoolMarkup(roll, {label: "Destino · dadi ritirati"});
+      if (!canReroll(message)) return;
       await message.update({
         rolls: [...message.rolls, roll].map(r => r.toJSON()),
         flavor: message.flavor + summary + `<p>6 conservati: ${kept} · Successi finali: ${successes}${cost}</p>`,

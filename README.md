@@ -12,6 +12,8 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 
 **Destino.** Dopo una prova di un PG, chi ha tirato può usare **Usa il Destino** in chat per conservare i 6 e ritirare una volta gli altri dadi. Se nel rilancio esce almeno un 1, segna un solo punto di Eridazione sulla scheda. Per un tiro fatale o per il difensore di una prova contrapposta, seleziona **Prova senza Destino** sulla scheda prima di tirare.
 
+**Danni delle armi.** Il tiro mostra il danno base e quanti successi extra servono per un critico. Il master può scegliere **Risolvi il colpo** in chat, indicare il bersaglio e assegnare i successi extra. Dopo aver verificato difese e capacità come *Colpo di striscio*, tira l’armatura e conferma la variazione di PF, Sanità e armatura. Le ferite critiche si risolvono con le tabelle del quickstart.
+
 ## Scene dell’avventura
 
 Il compendio **Lo scienziato di Pripyat · Scene** contiene la mappa della città (pagine 102–103 del quickstart) e il secondo piano del palazzo della Krae (pagina 106). Come master, importa la scena nel mondo, aprila per controllarla e attivala quando vuoi mostrarla ai giocatori. La mappa della città include la legenda originale dei luoghi. La planimetria è senza griglia e puoi collocarvi i token del gruppo.
