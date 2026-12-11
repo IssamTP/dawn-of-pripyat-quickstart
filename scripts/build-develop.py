@@ -28,7 +28,12 @@ stable_id = manifest["id"]
 dev_id = stable_id + "-dev"
 archive = f"{dev_id}-{args.version}.zip"
 manifest.update(id=dev_id, title=manifest["title"] + " (Develop)", version=args.version,
+                url=manifest["url"].rstrip("/") + "/tree/develop",
                 manifest=base + "/system.json", download=base + "/" + archive)
+for media in manifest.get("media", []):
+    for field in ("url", "thumbnail"):
+        if media.get(field, "").startswith(f"systems/{stable_id}/"):
+            media[field] = media[field].replace(f"systems/{stable_id}/", f"systems/{dev_id}/", 1)
 
 with tempfile.TemporaryDirectory(dir=out) as tmp:
     staging = Path(tmp)

@@ -70,5 +70,11 @@
   ],
   "url": "https://github.com/IssamTP/dawn-of-pripyat-quickstart",
   "manifest": "https://raw.githubusercontent.com/IssamTP/dawn-of-pripyat-quickstart/master/system.json",
-  "download": "https://github.com/IssamTP/dawn-of-pripyat-quickstart/releases/download/v0.2.8/dop-foundry-quickstart.zip"
+  "download": "https://github.com/IssamTP/dawn-of-pripyat-quickstart/releases/download/v0.2.8/dop-foundry-quickstart.zip",
+  "media": [
+    {
+      "type": "setup",
+      "url": "systems/dop-foundry-quickstart/assets/quickstart-cover.jpg"
+    }
+  ]
 }

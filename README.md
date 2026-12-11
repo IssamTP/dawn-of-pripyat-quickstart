@@ -10,15 +10,15 @@ Questo adattamento in italiano per **Foundry VTT 14** permette di giocare l’av
 - **16 profili di PNG, animali e mutanti** da portare in scena, dai soldati della Lysenko ai Vurdalak. Il master può importarli, duplicarli e rinominarli. Ogni avversario sulla mappa tiene traccia dei propri punti ferita.
 - **Tiri in chat e iniziativa.** Le schede calcolano i dadi delle prove e contano i successi. Per gli attacchi di fauna e mutanti, la chat mostra l’esito della tabella del quickstart. Il master applica danni ed effetti.
 
-**Destino.** Dopo una prova di un PG, chi ha tirato può usare **Usa il Destino** in chat per conservare i 6 e ritirare una volta gli altri dadi. Se nel rilancio esce almeno un 1, segna un solo punto di Eridazione sulla scheda. Per un tiro fatale o per il difensore di una prova contrapposta, seleziona **Prova senza Destino** sulla scheda prima di tirare.
+## In sviluppo
 
-**Danni delle armi.** Il tiro mostra il danno base e quanti successi extra servono per un critico. Il master può scegliere **Risolvi il colpo** in chat, indicare il bersaglio e assegnare i successi extra. Dopo aver verificato difese e capacità come *Colpo di striscio*, tira l’armatura e conferma la variazione di PF, Sanità e armatura. Le ferite critiche si risolvono con le tabelle del quickstart.
+Queste novità fanno parte del playtest di `develop`. Per provarle, usa il [manifest del canale Develop](#playtest-pubblico--develop).
 
-**Colpo di Fortuna.** In cima alla scheda di ogni pregenerato trovi il nome e l’effetto del suo Colpo di Fortuna. Con **Mostra in chat** puoi farlo leggere al tavolo.
-
-## Diario del master
-
-Apri **Quickstart · Diario del master** nei compendi. La **Guida del master** collega scene, PG e avversari, indica le pagine del Quickstart da consultare e spiega come riutilizzare i profili in una storia tua.
+- **Destino.** Dopo una prova di un PG, chi ha tirato può usare **Usa il Destino** in chat per conservare i 6 e ritirare una volta gli altri dadi. Se nel rilancio esce almeno un 1, segna un solo punto di Eridazione sulla scheda. Per un tiro fatale o per il difensore di una prova contrapposta, seleziona **Prova senza Destino** sulla scheda prima di tirare.
+- **Danni delle armi.** Il tiro mostra il danno base e quanti successi extra servono per un critico. Il master può scegliere **Risolvi il colpo** in chat, indicare il bersaglio e assegnare i successi extra. Dopo aver verificato difese e capacità come *Colpo di striscio*, tira l’armatura e conferma la variazione di PF, Sanità e armatura. Le ferite critiche si risolvono con le tabelle del quickstart.
+- **Colpo di Fortuna.** In cima alla scheda di ogni pregenerato trovi il nome e l’effetto del suo Colpo di Fortuna. Con **Mostra in chat** puoi farlo leggere al tavolo.
+- **Diario del master.** Apri **Quickstart · Diario del master** nei compendi. La **Guida del master** collega scene, PG e avversari, indica le pagine del Quickstart da consultare e spiega come riutilizzare i profili in una storia tua.
+- **Copertina.** La scheda del sistema in Foundry usa l’illustrazione della prima pagina del Quickstart.
 
 ## Scene dell’avventura
 
